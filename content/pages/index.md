@@ -3,7 +3,7 @@ title: Gholamreza (Reza) Haffari
 ---
 <img class="photo" src="/static/images/reza.jpg" alt="Reza Haffari">
 
-I am a Professor and ARC Future Fellow in the [Department of Data Science and AI](https://www.monash.edu/it/dsai) at [Monash University](https://www.monash.edu), where I am also Director of Engagement. I am Head of Language and Speech Processing at [OpenStream AI](https://openstream.ai/).
+I am a Professor in the [Department of Data Science and AI](https://www.monash.edu/it/dsai) at [Monash University](https://www.monash.edu), where I am also Director of Engagement. I am Head of Language and Speech Processing at [OpenStream AI](https://openstream.ai/).
 
 **Prospective Students:** Please read [this page](/prospective/) before you contact me. Due to the large volume of emails, I may not be able to answer all of them; apologies! International undergrad students: please email me only if you have your own funding, as I do not have any funding to support interns.
 
@@ -22,5 +22,7 @@ My research is in natural language processing and machine learning, with a focus
 
 ## Highlights
 
+- I co-chaired the Industry Track at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
+- We presented a tutorial on [Continual Learning of Large Language Models](https://monashnlp.github.io/monashnlp/cl4llm/) at EMNLP 2025.
 - Our [multi-agent approach to machine translation of long context (TransAgents)](https://arxiv.org/abs/2405.11804) is covered in [Andrew Ng's newsletter](https://www.deeplearning.ai/the-batch/issue-262/).
 - Our team presented 3 papers/posters + 1 tutorial at ACL 2024! You can obtain the slides and resources of the tutorial on [Presentation Matters: How to Communicate Science in the NLP Venues and in the Wild?](https://github.com/rezahaffari/acl24-tut-nlp-communication)

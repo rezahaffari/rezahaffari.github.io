@@ -6,33 +6,37 @@ title: Research Team
 
 | Since | Name | Topic |
 |---|---|---|
-| 2022 | Dr. Zhuang Li (Monash University) | Socio-Cultural NLP, Semantic Parsing, LLMs |
-| 2021 | Dr. TongTong Wu (Monash University) | LLMs, Continual Learning |
-| 2021 | Dr. Devin Hua (Monash University) | Agents, Few-Shot and In-Context Learning, LLMs |
+| 2025 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
+| 2021 | Dr. Tongtong Wu (Monash University) | LLMs, Continual Learning |
 
 ## PhD Students
 
 | Since | Name | Topic |
 |---|---|---|
+| | Junnan Liu (Monash University) | LLM Reasoning, Agentic Systems |
 | 2024 | Pinaki Das (IITB-Monash) | Machine Translation |
 | 2024 | Viet Thanh Pham (Monash University) | Safety and Alignment of LLMs |
 | 2024 | Akide Liu (Monash University) | Efficient LLMs, Multimodal Foundation Models |
-| 2023 | Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
 | 2023 | Minghan Wang (Monash University) | Speech-text Foundation Models |
 | 2023 | Hao Yang (Monash University) | Safety and Alignment of Foundation Models |
 | 2023 | Tien Manh Luong (Monash University) | Speech-text Foundation Models |
 | 2023 | Farshad Noravesh (Monash University) | Biomedical Text Processing |
-| 2021 | Shilin Qu (Monash University) | Knowledge Graphs, LLMs |
-| 2021 | Lin Chuang (Monash University) | Multimodal Learning |
-| 2021 | Jinming Zhao (Monash University) | Speech Translation |
-| 2021 | Haolan Zhan (Monash University) | Dialogue Systems |
-| 2020 | Tao Feng (Monash University) | Dialogue Systems |
-| 2020 | Minghao Wu (Monash University) | Machine Translation |
+| 2021 | Dongwon (Kelvin) Ryu (Monash University) | Text-based Interactive Games |
 
 ## Alumni
 
 | Years | Name | Topic | Next position |
 |---|---|---|---|
+| 2026 | Shuo Huang (PhD, Monash University) | Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting |  |
+| 2021–2026 | Haolan Zhan (PhD, Monash University) | Advancing Dialogue Systems in Low-Resource Conditions: A Synthetic Data Generation Approach | Postdoctoral Research Fellow, University of Melbourne |
+| 2021–2026 | Shilin Qu (PhD, Monash University) | Scalable Hypergraph Learning: Message Passing, Prediction, and Construction |  |
+| 2020–2026 | Tao Feng (PhD, Monash University) | Developing Open-Domain Dialogue Systems with Causal Insights |  |
+| 2022–2025 | Linhao Luo (PhD, Monash University) | Learning and Reasoning on Knowledge Graphs: From Graph Neural Networks to Large Language Models | Research Fellow, Monash University |
+| 2021–2025 | Minghao Wu (PhD, Monash University) | Document-Level Machine Translation |  |
+| 2021–2025 | Jinming Zhao (PhD, Monash University) | Advancing Data-Constrained Spoken Language Translation |  |
+| 2021–2025 | Chuang Lin (PhD, Monash University) | Advancing Object Detection in the Wild |  |
+| From 2021 | Dr. Devin Hua (Research Fellow, Monash University) | Agents, Few-Shot and In-Context Learning, LLMs | Senior Research Associate, UNSW |
+| 2023–2024 | Dr. Zhuang Li (Research Fellow, Monash University) | Socio-Cultural NLP, Semantic Parsing, LLMs | Lecturer, RMIT University |
 | 2020–2024 | Xiaoyu Guo (PhD, Monash University) | Question Answering, Reasoning, LLMs | Research Fellow, University of Adelaide |
 | 2020–2024 | Fatemeh Shiri (Research Fellow, Monash University) | Knowledge Graphs, LLMs, Multimodal Foundation Models | Senior Applied Scientist, OpenStream AI |
 | 2020–2024 | Farhad Moghimifar (Research Fellow, Monash University) | Agents, RAG, Multimodal Foundation Models | Senior Applied Scientist, Oracle Labs |
@@ -40,7 +44,7 @@ title: Research Team
 | 2021–2022 | Christian Simon (Research Fellow, Monash University) | Learning with Less Labels | Research Scientist, Sony |
 | 2019–2023 | Trang Vu (PhD, Monash University) | Learning in Low-Resource Conditions | Lecturer, Monash University |
 | 2019–2023 | Islam Nassar (PhD, Monash University) | Vision-Language Models and Learning in Low-Resource Conditions | Principal Applied Scientist, Oracle Labs |
-| 2019–2023 | Zhuang Li (PhD, Monash University) | Semantic Parsing | Research Fellow, Monash University |
+| 2019–2023 | Zhuang Li (PhD, Monash University) | Semantic Parsing in Limited Resource Conditions | Lecturer, RMIT University |
 | 2021–2023 | Sameen Maruf (Research Fellow, Monash University) | Explainable AI | Senior AI Scientist, Oracle Labs |
 | 2018–2022 | Snow Situ (PhD, Monash University) | Explainable AI | Senior AI Scientist, Oracle Labs |
 | 2018–2022 | Xuanli He (PhD, Monash University) | Context-aware Natural Language Understanding and Generation | Research Fellow, UCL |
@@ -60,6 +64,7 @@ title: Research Team
 | 2015–2018 | Cong Duy Vu Hoang (Melbourne University) | On the Use of Prior and External Knowledge in Neural Sequence Models | Principal Applied Scientist, Oracle Labs |
 | 2014–2018 | Bo Chen (Monash University) | Learning Similarity Measures | Research Associate at The University of Adelaide |
 | 2013–2018 | Mohammad Shamsur Rahman (PhD, Monash University) | Analysing Tumour Heterogeneity With Advanced Statistical Models |  |
+| 2018 | Jiangning Song (PhD, Monash University) | Predicting functional sites in proteins using intelligent machine learning and data mining |  |
 | 2017–2018 | Omar Al Zeidi (MSc, Monash University) | Deep Neural Networks for Non-Intrusive Load Monitoring |  |
 | 2017–2018 | Islam Nassar (MSc, Monash University) | Automatic Text Simplification of Medical Reports |  |
 | 2017–2018 | Faik Aydin (MSc, Monash University) | Medical Multi-Model Classifiers Under Low Data Strain |  |
