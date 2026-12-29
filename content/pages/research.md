@@ -8,7 +8,8 @@ title: Research
 - **Neuro-Symbolic AI and Knowledge Graphs**, e.g. faithful reasoning over knowledge graphs, graph foundation models for retrieval-augmented generation (RAG), causal discovery with LLMs
 - **Safe and Trustworthy LLMs**, e.g. jailbreaking and guardrails, safety of audio and omni models, privacy-preserving rewriting, machine unlearning
 - **Alignment with People and Cultures**, e.g. multilingual preference alignment, personalisation, socio-cultural norms
-- **Multimodal and Embodied AI**, e.g. speech and audio LLMs, spatial and compositional visual reasoning, embodied agents
+- **Embodied (Physical) AI**, e.g. closing the perception, reasoning and action loop, active visual reasoning, language-guided embodied agents, robust robotic perception
+- **Multimodal AI**, e.g. speech and audio LLMs, spatial and compositional visual reasoning
 - **Efficient and Continual Learning**, e.g. KV-cache compression, data selection for instruction tuning, continual learning of LLMs
 - **Multilingual NLP and Machine Translation**, e.g. low-resource languages, long-document, simultaneous and video-guided translation
 
