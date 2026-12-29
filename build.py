@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Builds the website into _site/.
+
+    python build.py            check the content, then build
+    python build.py --check    only check the content
+    python build.py --serve    build, then preview at http://localhost:8000
+"""
+import collections, difflib, html, re, shutil, sys
+from pathlib import Path
+
+import jinja2, markdown, yaml
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "_site"
+# Fields used by the website only; they are left out of the BibTeX shown to visitors.
+SITE_FIELDS = {"arxiv", "code", "slides", "video", "website", "award"}
+VENUE_FIELDS = ("journal", "booktitle", "howpublished", "school", "publisher")
+LINK_FIELDS = {"code": "Code", "slides": "Slides", "video": "Video", "website": "Website"}
+ACCENTS = {"'": "\u0301", "`": "\u0300", '"': "\u0308", "^": "\u0302", "~": "\u0303",
+           "=": "\u0304", ".": "\u0307", "c": "\u0327", "v": "\u030c", "u": "\u0306", "H": "\u030b", "k": "\u0328"}
+
+
+class BibError(Exception):
+    pass
+
+
+def parse_bib(text):
+    """Returns a list of entries: {type, key, fields}. Text outside entries is a comment."""
+    text = re.sub(r"(?m)^\s*%.*$", "", text)
+    entries, pos = [], 0
+    while (m := re.compile(r"@(\w+)\s*\{").search(text, pos)):
+        i, depth = m.end(), 1
+        while i < len(text) and depth:
+            depth += {"{": 1, "}": -1}.get(text[i], 0) if text[i - 1] != "\\" else 0
+            i += 1
+        body, pos = text[m.end():i - 1], i
+        if depth:
+            raise BibError(f"unbalanced braces in the entry starting: {text[m.start():m.start() + 60]!r}")
+        if m[1].lower() in ("comment", "string", "preamble"):
+            continue
+        key, _, rest = body.partition(",")
+        if re.search(r"(?m)^\s*@\w+\s*\{", rest):
+            raise BibError(f"{key.strip()}: a closing brace is missing before the next entry")
+        entries.append({"type": m[1].lower(), "key": key.strip(), "fields": parse_fields(rest, key.strip())})
+    return entries
+
+
+def parse_fields(s, key):
+    fields, i = {}, 0
+    name = re.compile(r"[\s,]*([\w-]+)\s*=\s*")
+    while (m := name.match(s, i)):
+        i, start = m.end(), m.end()
+        if i < len(s) and s[i] in '{"':
+            quote, depth = s[i] == '"', 0
+            i += 1
+            while i < len(s):
+                c = s[i] if s[i - 1] != "\\" else ""
+                if (c == '"' and quote and depth == 0) or (c == "}" and not quote and depth == 0):
+                    break
+                depth += {"{": 1, "}": -1}.get(c, 0)
+                i += 1
+            value, i = s[start + 1:i], i + 1
+        else:
+            i = s.find(",", start) if "," in s[start:] else len(s)
+            value = s[start:i]
+        fields[m[1].lower()] = re.sub(r"\s+", " ", value).strip()
+    if s[i:].strip(" ,\n\t\r"):
+        raise BibError(f"{key}: cannot read the text near {s[i:].strip()[:50]!r} (missing comma?)")
+    return fields
+
+
+def plain(s):
+    """LaTeX to readable text."""
+    import unicodedata
+    s = re.sub(r"\\([`'\"^~=.]|[cvuHk](?=[\s{]))\s*\{?\\?([A-Za-z])\}?",
+               lambda m: unicodedata.normalize("NFC", m[2] + ACCENTS[m[1]]), s)
+    s = re.sub(r"\\(?:text\w+|emph)\s*", "", s)
+    s = s.replace(r"\ss", "ß").replace(r"\o", "ø").replace("~", " ").replace("--", "–")
+    return re.sub(r"\\([&%$#_])", r"\1", s).replace("{", "").replace("}", "")
+
+
+def author_names(s):
+    out = []
+    for a in re.split(r"\s+and\s+", s):
+        parts = [p.strip() for p in plain(a).split(",")]
+        out.append(" ".join(reversed(parts)) if len(parts) == 2 else ", ".join(parts))
+    return out
+
+
+def to_bibtex(e):
+    body = ",\n".join(f"  {k} = {{{v}}}" for k, v in e["fields"].items() if k not in SITE_FIELDS)
+    return f"@{e['type']}{{{e['key']},\n{body}\n}}"
+
+
+def check(entries):
+    errors, keys, titles, arxiv = [], set(), {}, {}
+    for e in entries:
+        f, k = e["fields"], e["key"]
+        if k in keys:
+            errors.append(f"{k}: this key is used twice")
+        keys.add(k)
+        for need in ("title", "author", "year"):
+            if not f.get(need):
+                errors.append(f"{k}: missing '{need}'")
+        if not re.fullmatch(r"(19|20)\d\d", f.get("year", "2000")):
+            errors.append(f"{k}: year should be four digits, not {f['year']!r}")
+        if not any(f.get(v) for v in VENUE_FIELDS):
+            errors.append(f"{k}: missing a venue (journal, booktitle or howpublished)")
+        for u in ("url", *LINK_FIELDS):
+            if f.get(u) and not re.match(r"https?://", f[u]):
+                errors.append(f"{k}: '{u}' should start with http:// or https://")
+        t = re.sub(r"\W+", " ", plain(f.get("title", "")).lower()).strip()
+        for other, k2 in titles.items():
+            m = difflib.SequenceMatcher(None, t, other)
+            if t == other or (m.quick_ratio() > 0.93 and m.ratio() > 0.93):
+                errors.append(f"{k}: looks like the same paper as {k2}; keep one entry (update {k2} instead)")
+        titles[t] = k
+        num = f.get("arxiv", "")
+        if num and not re.fullmatch(r"\d{4}\.\d{4,5}", num):
+            errors.append(f"{k}: arxiv should be a number like 2405.11804, not {num!r}")
+        elif num and num in arxiv:
+            errors.append(f"{k}: same arXiv number as {arxiv[num]}; update that entry instead")
+        arxiv[num] = k
+    return errors
+
+
+def load():
+    site = yaml.safe_load((ROOT / "content/site.yml").read_text("utf-8"))
+    entries = parse_bib((ROOT / "content/publications.bib").read_text("utf-8"))
+    return site, entries
+
+
+def view(e, me):
+    f = e["fields"]
+    names = [{"name": n, "me": me.lower() in n.lower()} for n in author_names(f["author"])]
+    venue = plain(next(f[v] for v in VENUE_FIELDS if f.get(v)))
+    if e["type"] in ("phdthesis", "mastersthesis"):
+        venue = {"phdthesis": "PhD Thesis, ", "mastersthesis": "MSc Thesis, "}[e["type"]] + venue
+    title, url = plain(f["title"]), f.get("url") or (f.get("doi") and "https://doi.org/" + f["doi"])
+    links = [(label, f[k]) for k, label in LINK_FIELDS.items() if f.get(k)]
+    if f.get("arxiv") and "arxiv.org" not in (url or ""):
+        links.insert(0, ("arXiv", "https://arxiv.org/abs/" + f["arxiv"]))
+    words = " ".join([title, venue, f["year"], *(n["name"] for n in names)])
+    return {"key": e["key"], "title": title, "url": url, "authors": names, "venue": venue, "year": int(f["year"]),
+            "award": plain(f.get("award", "")), "note": plain(f.get("note", "")), "bibtex": to_bibtex(e),
+            "links": links, "search": words.lower(),
+            "preprint": e["type"] in ("misc", "unpublished") or "arxiv" in venue.lower()}
+
+
+def build():
+    site, entries = load()
+    if errors := check(entries):
+        sys.exit("Please fix content/publications.bib:\n  - " + "\n  - ".join(errors))
+    env = jinja2.Environment(loader=jinja2.FileSystemLoader(ROOT / "templates"), autoescape=True,
+                             trim_blocks=True, lstrip_blocks=True)
+    pubs = [view(e, site["highlight_author"]) for e in entries]
+    years = collections.OrderedDict()
+    for p in sorted(pubs, key=lambda p: -p["year"]):  # stable: keeps the file's order within a year
+        if not p["preprint"]:
+            years.setdefault(p["year"], []).append(p)
+    preprints = sorted((p for p in pubs if p["preprint"]), key=lambda p: -p["year"])
+    sections = ([("Preprints", preprints)] if preprints else []) + list(years.items())
+
+    shutil.rmtree(OUT, ignore_errors=True)
+    shutil.copytree(ROOT / "static", OUT / "static")
+    for src in sorted((ROOT / "content/pages").glob("*.md")):
+        _, front, body = src.read_text("utf-8").split("---\n", 2)
+        page, home = yaml.safe_load(front), src.stem == "index"
+        root = "./" if home else "../"
+        body = body.replace("](/", "](" + root).replace('src="/', f'src="{root}')
+        ctx = dict(site=site, page=page, slug="" if home else src.stem, root=root,
+                   content=markdown.markdown(body, extensions=["extra", "sane_lists"]),
+                   sections=sections)
+        dest = OUT / ("index.html" if home else f"{src.stem}/index.html")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(env.get_template(page.get("template", "page") + ".html").render(ctx), "utf-8")
+    for old, new in site["redirects"].items():
+        dest, target = OUT / old, html.escape("../" + new)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
+                        f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}">'
+                        f'<p>This page has moved <a href="{target}">here</a>.</p>\n', "utf-8")
+    print(f"Built {len(pubs)} publications into {OUT.name}/")
+
+
+if __name__ == "__main__":
+    try:
+        if "--check" in sys.argv:
+            _, entries = load()
+            errors = check(entries)
+            sys.exit("\n".join(errors) if errors else print(f"OK: {len(entries)} publications"))
+        build()
+    except BibError as e:
+        sys.exit(f"Please fix content/publications.bib: {e}")
+    if "--serve" in sys.argv:
+        import functools, http.server
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=OUT)
+        print("Preview: http://localhost:8000")
+        http.server.ThreadingHTTPServer(("127.0.0.1", 8000), handler).serve_forever()

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title ~ " - " ~ site.title if slug else site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+</head>
+<body>
+<div class="wrap">
+<header><a class="name" href="{{ root }}">{{ site.title }}</a></header>
+<nav class="card" aria-label="Main">
+{% for label, target in site.nav.items() %}
+<a href="{{ root }}{{ target ~ '/' if target }}"{% if target == slug %} aria-current="page"{% endif %}>{{ label }}</a>
+{% endfor %}
+</nav>
+<main class="card">
+<h1>{{ page.title }}</h1>
+{{ content | safe }}
+{% block extra %}{% endblock %}
+</main>
+<footer>{{ site.disclaimer }}</footer>
+</div>
+</body>
+</html>

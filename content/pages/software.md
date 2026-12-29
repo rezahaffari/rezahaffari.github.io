@@ -1,0 +1,13 @@
+---
+title: Software
+---
+- **[Koala](https://koala-index.erc.monash.edu/)**: An Index for Quantifying Overlaps with Pre-training Corpora. [Paper](https://arxiv.org/abs/2303.14770), EMNLP System Demonstrations, 2023
+- **[ALIL](https://github.com/Grayming/ALIL)**: Learning How to Actively Learn: A Deep Imitation Learning Approach. [Paper](https://users.monash.edu.au/~gholamrh/publications/acl2018-activelearning.pdf), ACL, 2018
+- **[MANTIDAE](https://github.com/duyvuleo/Mantidae)**:
+    - Towards Decoding as Continuous Optimization in Neural Machine Translation. [Paper](https://users.monash.edu.au/~gholamrh/publications/emnlp17relopt.pdf), EMNLP, 2017
+    - Incorporating Structural Alignment Biases into an Attentional Neural Translation Model. [Paper](http://arxiv.org/pdf/1601.01085v1.pdf), NAACL-HLT, 2016
+- **[CSTLM](https://github.com/eehsan/cstlm)**:
+    - Fast, Small and Exact: Infinite-order Language Modelling with Compressed Suffix Trees. [Paper](https://users.monash.edu.au/~gholamrh/publications/tacl2016.pdf), TACL, 2016
+    - Richer Interpolative Smoothing Based on Modified Kneser-Ney Language Modeling. [Paper](https://users.monash.edu.au/~gholamrh/publications/emnlp2016), EMNLP, 2016
+    - Compact, Efficient and Unlimited Capacity: Language Modeling with Compressed Suffix Trees. [Paper](https://users.monash.edu.au/~gholamrh/publications/cstlm-emnlp15.pdf), EMNLP, 2015
+- **[DRLM](https://github.com/jiyfeng/drlm)**: A Latent Variable Recurrent Neural Network for Discourse-Driven Language Models. [Paper](http://arxiv.org/abs/1603.01913), NAACL-HLT, 2016

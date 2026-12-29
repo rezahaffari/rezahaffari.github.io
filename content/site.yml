@@ -1,0 +1,30 @@
+title: Reza Haffari
+description: Gholamreza (Reza) Haffari, Professor at Monash University. Natural language processing, machine learning and large language models.
+highlight_author: Haffari     # this name is underlined in the publication list
+scholar: https://scholar.google.com/citations?hl=en&user=Perjx5EAAAAJ&view_op=list_works&sortby=pubdate
+disclaimer: This page, its content and style, are the responsibility of the author and do not necessarily represent the views, policies or opinions of Monash University.
+
+nav:                          # label: page (file name in content/pages, "" is the home page)
+  Home: ""
+  Research: research
+  Publications: publications
+  Team: team
+  Datasets: datasets
+  Software: software
+  Talks: talks
+  Teaching: teaching
+  Contact: contact
+
+redirects:                    # old address: new page
+  HomePage/HomePage.html: ""
+  Research/research.html: research/
+  Project/project.html: research/
+  Grant/Grants.html: research/
+  Publication/publication.html: publications/
+  Publication/byYear.html: publications/
+  Supervision/Supervision.html: team/
+  Tutorial/tutorial.html: talks/
+  Research/data.html: software/
+  Teaching/teaching.html: teaching/
+  Contact/contact.html: contact/
+  Propsective/propsective.html: prospective/
