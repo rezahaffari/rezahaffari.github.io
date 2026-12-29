@@ -9,16 +9,9 @@ I am a Professor in the [Department of Data Science and AI](https://www.monash.e
 
 ## Research
 
-My research is in natural language processing and machine learning, with a focus on large language models. You can find more details on the [research page](/research/) and the [publications page](/publications/).
+My research is in natural language processing and machine learning, with a focus on large language models (LLMs) and AI agents. I want them to reason reliably, which we work on through reinforcement learning, knowledge graphs and causality, and to be safe and aligned with people from different cultures. Much of our work goes beyond English text, to machine translation, low-resource languages, speech and vision. We also make models more efficient and able to keep learning over time.
 
-- **Neuro-Symbolic AI Agents**, e.g. integrating LLMs and symbolic methods for multi-modal agents that operate/learn by perception, planning, acting, and feedback
-- **Machine Learning**, e.g. deep generative models, Bayesian learning and inference, deep causal models, explainable AI, deep reinforcement learning
-- **Knowledge Graphs and LLMs**, e.g. effective approaches for hybrid LLM-KG reasoning, certifying LLM knowledge/reasoning
-- **Efficient and Effective LLMs**, e.g. better architectures, better decoding/inference, better training algorithms (long-context LLMs, KV-caching)
-- **Continual Learning**, e.g. LLM knowledge editing, retrieval augmented generation (RAG)
-- **Reliable and Safe LLMs**, e.g. alignment algorithms (RLHF), social-cultural norms, jailbreaking and defence mechanisms
-- **Multilingual and Multimodal Foundation Models**, e.g. covering low-resource languages, speech/video/text/code modalities
-- **Real-life Applications**, e.g. text/speech/document translation, question-answering, coding, dialogue systems
+You can find more details on the [research page](/research/) and the [publications page](/publications/).
 
 ## Highlights
 

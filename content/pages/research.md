@@ -3,16 +3,16 @@ title: Research
 ---
 ## Research Areas
 
-- **Neuro-Symbolic AI Agents**, e.g. integrating LLMs and symbolic methods for multi-modal agents that operate/learn by perception, planning, acting, and feedback
-- **Machine Learning**, e.g. deep generative models, Bayesian learning and inference, deep causal models, explainable AI, deep reinforcement learning
-- **Knowledge Graphs and LLMs**, e.g. effective approaches for hybrid LLM-KG reasoning, certifying LLM knowledge/reasoning
-- **Efficient and Effective LLMs**, e.g. better architectures, better decoding/inference, better training algorithms (long-context LLMs, KV-caching)
-- **Continual Learning**, e.g. LLM knowledge editing, retrieval augmented generation (RAG)
-- **Reliable and Safe LLMs**, e.g. alignment algorithms (RLHF), social-cultural norms, jailbreaking and defence mechanisms
-- **Multilingual and Multimodal Foundation Models**, e.g. covering low-resource languages, speech/video/text/code modalities
-- **Real-life Applications**, e.g. text/speech/document translation, question-answering, coding, dialogue systems
+- **LLM Agents and Multi-Agent Systems**, e.g. designing how agents collaborate, efficient agentic systems, social simulation, agents for translation and coding
+- **Reasoning and Reinforcement Learning**, e.g. inference-time scaling, latent reasoning, learning rewards from demonstrations, on-policy distillation
+- **Neuro-Symbolic AI and Knowledge Graphs**, e.g. faithful reasoning over knowledge graphs, graph foundation models for retrieval-augmented generation (RAG), causal discovery with LLMs
+- **Safe and Trustworthy LLMs**, e.g. jailbreaking and guardrails, safety of audio and omni models, privacy-preserving rewriting, machine unlearning
+- **Alignment with People and Cultures**, e.g. multilingual preference alignment, personalisation, socio-cultural norms
+- **Multimodal and Embodied AI**, e.g. speech and audio LLMs, spatial and compositional visual reasoning, embodied agents
+- **Efficient and Continual Learning**, e.g. KV-cache compression, data selection for instruction tuning, continual learning of LLMs
+- **Multilingual NLP and Machine Translation**, e.g. low-resource languages, long-document, simultaneous and video-guided translation
 
-See the [publications page](/publications/) for papers by topic, and the [team page](/team/) for the people behind them.
+See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
 
 ## Positions
 
