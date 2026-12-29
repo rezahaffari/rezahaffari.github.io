@@ -11,6 +11,8 @@ I am a Professor in the [Department of Data Science and AI](https://www.monash.e
 
 My research is in natural language processing and machine learning, with a focus on large language models (LLMs) and AI agents, from collaborative multi-agent systems to embodied (physical) AI that closes the loop between perception, reasoning and action. I want them to reason reliably, which we work on through reinforcement learning, knowledge graphs and causality, and to be safe and aligned with people from different cultures. Much of our work goes beyond English text, to machine translation, low-resource languages, speech and vision. We also make models more efficient through better inference algorithms and more effective systems, and able to keep learning over time through continual learning and self-improvement.
 
+Many of these questions go beyond computer science. We enjoy working with people in the social sciences (e.g. political science and anthropology), law, psychology, cognitive science and philosophy, in the natural and health sciences (e.g. biology, medicine, chemistry and materials), and in robotics, engineering and mathematics. If you're in one of these fields and see a connection, please get in touch.
+
 You can find more details on the [research page](/research/) and the [publications page](/publications/).
 
 ## Highlights
