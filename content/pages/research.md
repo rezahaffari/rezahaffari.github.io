@@ -3,15 +3,50 @@ title: Research
 ---
 ## Research Areas
 
-- **LLM Agents and Multi-Agent Systems**, e.g. designing how agents collaborate, efficient agentic systems, social simulation, agents for translation and coding
-- **Reasoning and Reinforcement Learning**, e.g. inference-time scaling, latent reasoning, learning rewards from demonstrations, on-policy distillation
-- **Neuro-Symbolic AI and Knowledge Graphs**, e.g. faithful reasoning over knowledge graphs, graph foundation models for retrieval-augmented generation (RAG), causal discovery with LLMs
-- **Safe and Trustworthy LLMs**, e.g. jailbreaking and guardrails, safety of audio and omni models, privacy-preserving rewriting, machine unlearning
-- **Alignment with People and Cultures**, e.g. multilingual preference alignment, personalisation, socio-cultural norms
-- **Embodied (Physical) AI**, e.g. closing the perception, reasoning and action loop, active visual reasoning, language-guided embodied agents, robust robotic perception
-- **Multimodal AI**, e.g. speech and audio LLMs, spatial and compositional visual reasoning
-- **Efficient and Continual Learning**, e.g. KV-cache compression, data selection for instruction tuning, continual learning of LLMs
-- **Multilingual NLP and Machine Translation**, e.g. low-resource languages, long-document, simultaneous and video-guided translation
+### Agents
+
+*How do agents work together, and act in the physical world?*  
+<span class="note">Multi-agent systems · Embodied (physical) AI · World models · Social simulation</span>
+
+We study how agents should be organised to collaborate, and how embodied agents close the loop between perception, reasoning and action. We're also exploring world models that let agents anticipate the consequences of their actions, both physical and social.
+
+See: [CARD](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fdc05db30de212a4137efd86208b6bf6-Abstract-Conference.html) (ICLR 26), [LiveCultureBench](https://aclanthology.org/2026.acl-long.1247/) (ACL 26), [Mini-BEHAVIOR-Gran](https://aclanthology.org/2026.emnlp-main.69/) (EMNLP 26), [TransAgents](https://aclanthology.org/2025.tacl-1.42/) (TACL 25)
+
+### Reasoning
+
+*How can models reason in ways we can trust?*  
+<span class="note">Inference-time scaling · Reinforcement learning · Knowledge graphs · Causality</span>
+
+We combine LLMs with reinforcement learning and structured knowledge, so their reasoning is more accurate, faithful and checkable.
+
+See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [G-reasoner](https://proceedings.iclr.cc/paper_files/paper/2026/hash/67e2da8af2476c7441c881fc253042a6-Abstract-Conference.html) (ICLR 26), [Graph-constrained Reasoning](https://proceedings.mlr.press/v267/luo25t.html) (ICML 25), [IRIS](https://aclanthology.org/2025.acl-long.463/) (ACL 25)
+
+### Safety and Alignment
+
+*How do we keep AI safe, and true to what people intend?*  
+<span class="note">Multimodal safety · Privacy · Human intentions · Culture, norms and values</span>
+
+We find and fix failures in text, speech and multimodal models, and align models with people's intentions, values and cultures. We're starting to look at safety in the physical world.
+
+See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [CultureInstruct](https://aclanthology.org/2025.naacl-long.465/) (NAACL 25)
+
+### Languages and Modalities
+
+*How do we make AI work for everyone, beyond English text?*  
+<span class="note">Machine translation · Low-resource languages · Speech · Vision</span>
+
+We extend models to more languages and dialects, and to speech, images and video.
+
+See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), [Persian Llama](https://aclanthology.org/2025.coling-main.594/) (COLING 25), [Conversational SimulMT](https://aclanthology.org/2025.iwslt-1.8/) (IWSLT 25), [NLP for Dialects](https://doi.org/10.1145/3712060) (ACM CSUR 25)
+
+### Efficient and Lifelong Learning
+
+*How can models do more with less, and keep improving?*  
+<span class="note">Efficient inference · Data selection · Continual learning · Self-improvement</span>
+
+We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. Self-improvement is an early direction for us.
+
+See: [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial)
 
 See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
 
