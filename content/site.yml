@@ -6,6 +6,7 @@ disclaimer: This page, its content and style, are the responsibility of the auth
 
 nav:                          # label: page (file name in content/pages, "" is the home page)
   Home: ""
+  About: about
   Research: research
   Publications: publications
   Team: team
@@ -18,7 +19,7 @@ redirects:                    # old address: new page
   HomePage/HomePage.html: ""
   Research/research.html: research/
   Project/project.html: research/
-  Grant/Grants.html: research/
+  Grant/Grants.html: about/
   Publication/publication.html: publications/
   Publication/byYear.html: publications/
   Supervision/Supervision.html: team/

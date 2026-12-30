@@ -52,6 +52,8 @@ hide_heading: true  # the page starts with its own section headings
 | 2020–2024 | Xiaoyu Guo (PhD, Monash University) | Question Answering, Reasoning, LLMs | Research Fellow, University of Adelaide |
 | 2020–2024 | Fatemeh Shiri (Research Fellow, Monash University) | Knowledge Graphs, LLMs, Multimodal Foundation Models | Senior Applied Scientist, OpenStream AI |
 | 2020–2024 | Farhad Moghimifar (Research Fellow, Monash University) | Agents, RAG, Multimodal Foundation Models | Senior Applied Scientist, Oracle Labs |
+| 2022–2023 | Tao He (Research Fellow, Monash University) | Socio-Cultural Norm Recognition |  |
+| 2022–2023 | Yufei Wang (Research Fellow, Monash University) | Assistive Dialogue Systems, Stylistic Natural Language Generation |  |
 | 2022–2023 | Shreya Ghosh (Research Fellow, Monash University) | Multi-Cultural Emotion Recognition |  |
 | 2020–2023 | Samitha Herath (Research Fellow, Monash University) | Learning with Less Labels | Senior Machine Learning Specialist, Additive Assurance |
 | 2021–2022 | Christian Simon (Research Fellow, Monash University) | Learning with Less Labels | Research Scientist, Sony |

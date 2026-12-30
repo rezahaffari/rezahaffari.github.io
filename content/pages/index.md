@@ -13,11 +13,12 @@ My research is in natural language processing and machine learning, with a focus
 
 Many of these questions go beyond computer science. We enjoy working with people in the social sciences (e.g. political science and anthropology), psychology, cognitive science, philosophy and law; in the natural and health sciences (e.g. biology, medicine, chemistry and materials); and in engineering and mathematics. If you're in one of these fields and see a connection, please get in touch.
 
-You can find more details on the [research page](/research/) and the [publications page](/publications/).
+You can find more details on the [research page](/research/) and the [publications page](/publications/). My positions, grants, awards and service are on the [about page](/about/).
 
 ## News
 
 - Four papers accepted to ICLR 2027, on agentic orchestration, on-policy distillation, memory evolution and recursive self-improvement. Congratulations to all my co-authors, students and collaborators!
+- Two papers at NeurIPS 2026, on personalised alignment of LLMs and active visual reasoning for embodied agents.
 - Two of our ARC Discovery Projects have been funded: *Contextual Safety and Alignment of Audio-Text Large Language Models*, and *Active and Auditable Visual Reasoning for Embodied Artificial Intelligence*. We are thankful to the Australian Research Council (ARC) for supporting our research.
 - Our recent tutorial at ACML 2026: [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/).
 - I co-chaired the Industry Track at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
