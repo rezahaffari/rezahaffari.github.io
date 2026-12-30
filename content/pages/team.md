@@ -68,7 +68,7 @@ hide_heading: true  # the page starts with its own section headings
 | 2021–2022 | Jiayi Chen (MSc, Monash University) |  |  |
 | 2017–2021 | Najam Zaidi (PhD, Monash University) | Studies on Text Generation in Neural Sequence Models | Senior AI Scientist, Oracle Labs |
 | 2017–2021 | Narjes Askarian (PhD, Monash University) | Low Data Visual Question Answering | NLP Scientist, SEEK |
-| 2020–2021 | Dr. Miao Zhang (Research Fellow, Monash University) |  | Assistant Prof, Harbin Institute of Technology (Shenzhen) |
+| 2020–2021 | Dr. Miao Zhang (Research Fellow, Monash University) | Neural Architecture Search | Assistant Prof, Harbin Institute of Technology (Shenzhen) |
 | 2018–2021 | Dr. Philip Arthur (Research Fellow, Monash University) |  | Principal Applied Scientist, Oracle Labs |
 | 2016–2021 | Diptesh Kanojia (IITB-Monash) |  | Lecturer at University of Surrey (UK) |
 | 2018–2021 | Fahimeh Saleh (Monash University) | Machine Translation | Senior Applied Scientist, Oracle Labs |
