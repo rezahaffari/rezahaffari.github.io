@@ -40,7 +40,12 @@ main li { margin-bottom: 5px; }
 img.photo { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 6px; }
 .callout { background: var(--tint); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 16px; margin: 0 0 16px; display: flow-root; }
 .callout p { margin: 0; }
-.news { max-height: 340px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); padding: 14px 16px 10px 0; }
+.news { max-height: 325px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px 10px 0;
+  /* a shadow shows at the top or bottom edge while there is more to scroll */
+  background: linear-gradient(var(--soft) 40%, transparent) top / 100% 48px no-repeat local,
+    linear-gradient(transparent, var(--soft) 60%) bottom / 100% 48px no-repeat local,
+    linear-gradient(rgba(0, 0, 0, .18), transparent) top / 100% 14px no-repeat scroll,
+    linear-gradient(transparent, rgba(0, 0, 0, .18)) bottom / 100% 14px no-repeat scroll, var(--soft); }
 .news ul { margin: 0; }
 @media print { .news { max-height: none; } }
 table { border-collapse: collapse; width: 100%; }
