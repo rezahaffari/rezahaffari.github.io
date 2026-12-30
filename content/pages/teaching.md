@@ -11,9 +11,9 @@ hide_heading: true  # the page starts with its own section headings
 - **Machine Learning Approaches for Dealing with Limited Bilingual Data in Statistical Machine Translation** (MT Summit 2009), with Anoop Sarkar. [Abstract](https://aclanthology.org/2009.mtsummit-tutorials.2/)
 - **Inductive Semi-supervised Learning Methods for Natural Language Processing** (HLT-NAACL 2006), with Anoop Sarkar. [Abstract](https://aclanthology.org/N06-5005/)
 
-## Courses
+## Units
 
-- **Machine Learning**, formerly Data Analysis Algorithms (FIT5201): S2 2016, S1 2017, S2 2017, S1 2018, S1 2019, S1 2025
+- **Machine Learning**, formerly Data Analysis Algorithms (FIT5201): S2 2016, S1 2017, S2 2017, S1 2018, S1 2019, S1 2025, S2 2026
 - **Natural Language Processing** (FIT5217), as Chief Examiner: S2 2020
 - **Algorithms and Data Structures** (FIT2004): S2 2011, S1 2012, S2 2013, S1 2014, S1 2019
 - **Intelligent Systems**, formerly Artificial Intelligence (FIT3080): S2 2012, S2 2013, S2 2014, S2 2015, S2 2016, S2 2017, S2 2018
