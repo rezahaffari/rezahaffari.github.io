@@ -155,11 +155,10 @@ def build():
                              trim_blocks=True, lstrip_blocks=True)
     pubs = [view(e, site["highlight_author"]) for e in entries]
     years = collections.OrderedDict()
-    for p in sorted(pubs, key=lambda p: -p["year"]):  # stable: keeps the file's order within a year
-        if not p["preprint"]:
-            years.setdefault(p["year"], []).append(p)
-    preprints = sorted((p for p in pubs if p["preprint"]), key=lambda p: -p["year"])
-    sections = ([("Preprints", preprints)] if preprints else []) + list(years.items())
+    # Newest year first; within a year, arXiv-only papers come last. Stable: otherwise keeps the file's order.
+    for p in sorted(pubs, key=lambda p: (-p["year"], p["preprint"])):
+        years.setdefault(p["year"], []).append(p)
+    sections = list(years.items())
 
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "static", OUT / "static")

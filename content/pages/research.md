@@ -31,7 +31,7 @@ We find and fix failures in text, speech and multimodal/action models, and align
 
 On alignment, we personalise models when a user's objectives compete, and study socio-cultural alignment: whether agents respect cultural norms while completing tasks, and how models can represent differing views across populations.
 
-See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [Conformal Privacy Auditing](https://aclanthology.org/2026.emnlp-main.58/) (EMNLP 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [Balancing Safety and Over-Rejection](https://aclanthology.org/2025.emnlp-main.510/) (EMNLP 25), [MATO](https://arxiv.org/abs/2605.25342) (arXiv 26)
+See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [Conformal Privacy Auditing](https://aclanthology.org/2026.emnlp-main.58/) (EMNLP 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [Balancing Safety and Over-Rejection](https://aclanthology.org/2025.emnlp-main.510/) (EMNLP 25), [MATO](https://neurips.cc/virtual/2026/poster/150723) (NeurIPS 26)
 
 On socio-cultural alignment: [LiveCultureBench](https://aclanthology.org/2026.acl-long.1247/) (ACL 26), [Distributional Alignment under Domain Shift](https://aclanthology.org/2026.findings-acl.1026/) (ACL 26 Findings), [CultureInstruct](https://aclanthology.org/2025.naacl-long.465/) (NAACL 25)
 

@@ -1,16 +1,21 @@
 {% extends "page.html" %}
 {% block extra %}
 <p>Also see <a href="{{ site.scholar }}">Google Scholar</a> for the most up-to-date list.</p>
+<div class="years" role="navigation" aria-label="Publications by year">
+{% for year, papers in sections %}
+<a href="#y{{ year }}">{{ year }}</a>
+{% endfor %}
+</div>
 <div id="tools" hidden>
 <input id="q" type="search" placeholder="Search title, author, venue or year" aria-label="Search publications">
 <p id="count" role="status"></p>
 </div>
-{% for heading, papers in sections %}
-<section class="year">
-<h2>{{ heading }}</h2>
-<ul class="pubs">
+{% for year, papers in sections %}
+<section class="year" id="y{{ year }}">
+<h2>{{ year }}</h2>
+<ol class="pubs">
 {% for p in papers %}
-<li id="{{ p.key }}" data-search="{{ p.search }}">
+<li id="{{ p.key }}" value="{{ loop.index }}" data-search="{{ p.search }}">
 <div>{% for a in p.authors %}{% if a.me %}<u>{{ a.name }}</u>{% else %}{{ a.name }}{% endif %}{{ ", " if not loop.last }}{% endfor %}.</div>
 <div>{% if p.url %}<a class="title" href="{{ p.url }}">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}
  <span class="nowrap">(<button type="button" class="bib" aria-expanded="false">BibTeX</button></span>{% for label, url in p.links %}, <a href="{{ url }}">{{ label }}</a>{% endfor %})</div>
@@ -21,7 +26,7 @@
 <div class="bibtex" hidden><button type="button" class="copy">Copy</button><pre>{{ p.bibtex }}</pre></div>
 </li>
 {% endfor %}
-</ul>
+</ol>
 </section>
 {% endfor %}
 <script src="{{ root }}static/publications.js"></script>

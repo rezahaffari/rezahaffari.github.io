@@ -9,7 +9,10 @@
       li.hidden = !words.every(function (w) { return li.dataset.search.indexOf(w) >= 0; });
       if (!li.hidden) n++;
     });
-    sections.forEach(function (s) { s.hidden = !s.querySelector("li:not([hidden])"); });
+    sections.forEach(function (s) {
+      s.hidden = !s.querySelector("li:not([hidden])");
+      document.querySelector('.years a[href="#' + s.id + '"]').hidden = s.hidden;
+    });
     count.textContent = words.length ? n + (n === 1 ? " paper" : " papers") : "";
   }
   document.addEventListener("click", function (e) {

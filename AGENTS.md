@@ -25,7 +25,7 @@ Edit files in `content/` only, unless asked to change the design.
 
 One paper, one entry.
 
-- Only on arXiv: add it with `--arxiv`. It appears under "Preprints".
+- Only on arXiv: add it with `--arxiv`. It appears in its year, after the published papers, with the venue shown as "arXiv preprint".
 - Later accepted: edit that same entry. Change the type, venue, year, url, title and authors to the published version, and keep `arxiv = {NUMBER}`. It moves to its year and still links to arXiv. Titles can change on acceptance, so compare arXiv numbers, not only titles.
 - Published first, arXiv later: add `arxiv = {NUMBER}` to the existing entry.
 
