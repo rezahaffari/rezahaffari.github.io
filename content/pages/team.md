@@ -9,7 +9,7 @@ hide_heading: true  # the page starts with its own section headings
 |---|---|---|
 | 2025 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
 | 2025 | Dr. Minghan Wang (Monash University) | Socio-Cultural Safety and Alignment, Federated Learning, Multi-Agent Systems |
-| 2024 | Dr. Naim Rastgoo (Monash University) | Trustworthy AI, AI for Science |
+| 2024 | Dr. Naim Rastgoo (Monash University) | Human-AI Collaboration and Trust, AI for Science, Translational AI |
 | 2021 | Dr. Tongtong Wu (Monash University) | Continual Learning and Self-Improvement, Neuro-Symbolic and Coding Agents, Multi-Agent Systems |
 
 ## PhD Students
