@@ -2,6 +2,8 @@
 title: Research
 heading: Research Areas
 ---
+See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
+
 ### Agents
 
 *How do agents work together, and act in the physical world?*  
@@ -54,8 +56,6 @@ We also study how models and agents keep learning over their lifetime: taking in
 See: [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [MoE LLM Serving](https://arxiv.org/abs/2606.15177) (arXiv 26)
 
 On memory and lifelong learning: [LifeSpan Cognitive Systems](https://openreview.net/forum?id=LZ9FmeFeLV) (TMLR 25), When Does Memory Become Capability? (ICLR 27), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial), [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/) (ACML 26 Tutorial)
-
-See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
 
 ## Positions
 
