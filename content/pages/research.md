@@ -59,6 +59,8 @@ See the [publications page](/publications/) for our papers, and the [team page](
 
 ## Recent Grants and Projects
 
+- Contextual Safety and Alignment of Audio-Text Large Language Models, ARC DP, 595K, from 2027
+- Active and Auditable Visual Reasoning for Embodied Artificial Intelligence, ARC DP, 701K, from 2027
 - FIT Ignite: Trust-Aware Adaptive AI for Next-Generation Water Utility Decision Support, 2026-2027
 - Trustworthy Generative AI: Towards Safe and Aligned Foundation Models, 840K, 2024-2026
 - Aligning Large Language Models with Human Intention, eBay Research, 130K, 2024-2027
