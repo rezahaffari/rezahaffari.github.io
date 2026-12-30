@@ -20,7 +20,7 @@ See: [CARD](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fdc05db30de2
 
 We take a neuro-symbolic approach, combining LLMs with structured knowledge such as knowledge graphs, so their reasoning is more faithful and checkable. We also study how models can reason in latent space and not only in words, and how to improve their reasoning through reinforcement learning and inference-time scaling. Another focus is causality: how well LLMs can discover causal relations and reason about them, including for scientific questions.
 
-See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [G-reasoner](https://proceedings.iclr.cc/paper_files/paper/2026/hash/67e2da8af2476c7441c881fc253042a6-Abstract-Conference.html) (ICLR 26), [Graph-constrained Reasoning](https://proceedings.mlr.press/v267/luo25t.html) (ICML 25), [IRIS](https://aclanthology.org/2025.acl-long.463/) (ACL 25), [AIPO](https://arxiv.org/abs/2605.08401) (arXiv 26)
+See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [Latent-R1](https://arxiv.org/abs/2612.31836) (arXiv 26), [G-reasoner](https://proceedings.iclr.cc/paper_files/paper/2026/hash/67e2da8af2476c7441c881fc253042a6-Abstract-Conference.html) (ICLR 26), [Graph-constrained Reasoning](https://proceedings.mlr.press/v267/luo25t.html) (ICML 25), [IRIS](https://aclanthology.org/2025.acl-long.463/) (ACL 25), [AIPO](https://arxiv.org/abs/2605.08401) (arXiv 26)
 
 ### Safety and Alignment
 
