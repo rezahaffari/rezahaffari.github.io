@@ -3,7 +3,7 @@ title: Gholamreza (Reza) Haffari
 ---
 <img class="photo" src="/static/images/reza.jpg" alt="Reza Haffari">
 
-I am a Professor in the [Department of Data Science and AI](https://www.monash.edu/it/dsai) at [Monash University](https://www.monash.edu), where I am also Director of Engagement. I am Head of Language and Speech Processing at [OpenStream AI](https://openstream.ai/). I was named Australia's top researcher in Computational Linguistics in 2024 and 2025.
+I am a Professor in the [Department of Data Science and AI](https://www.monash.edu/it/dsai) at [Monash University](https://www.monash.edu), where I am also Director of Engagement. I was named Australia's top researcher in Computational Linguistics in 2024 and 2025.
 
 [Google Scholar](https://scholar.google.com/citations?hl=en&user=Perjx5EAAAAJ&view_op=list_works&sortby=pubdate) · [LinkedIn](https://www.linkedin.com/in/gholamrezahaffari/) · [Twitter/X](https://x.com/haffari) · [GitHub](https://github.com/rezahaffari)
 
