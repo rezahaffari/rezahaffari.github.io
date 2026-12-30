@@ -15,8 +15,10 @@ Many of these questions go beyond computer science. We enjoy working with people
 
 You can find more details on the [research page](/research/) and the [publications page](/publications/).
 
-## Highlights
+## News
 
+- 4 papers accepted to ICLR 2027! You can find more information on my [LinkedIn page](https://www.linkedin.com/in/gholamrezahaffari/).
+- Our recent tutorial at ACML 2026: [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/).
 - I co-chaired the Industry Track at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
 - We presented a tutorial on [Continual Learning of Large Language Models](https://monashnlp.github.io/monashnlp/cl4llm/) at EMNLP 2025.
 - Our [multi-agent approach to machine translation of long context (TransAgents)](https://arxiv.org/abs/2405.11804) is covered in [Andrew Ng's newsletter](https://www.deeplearning.ai/the-batch/issue-262/).
