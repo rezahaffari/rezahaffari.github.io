@@ -38,6 +38,9 @@ main h3 { font-size: 19px; margin: 24px 0 8px; }
 main p { margin: 0 0 16px; }
 main li { margin-bottom: 5px; }
 img.photo { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 6px; }
+.callout { background: var(--tint); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 16px; margin: 0 0 16px; display: flow-root; }
+.callout p { margin: 0; }
+summary { color: var(--accent); cursor: pointer; margin-bottom: 8px; }
 table { border-collapse: collapse; width: 100%; }
 th { text-align: left; }
 td, th { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }

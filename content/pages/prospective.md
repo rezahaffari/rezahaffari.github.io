@@ -3,6 +3,8 @@ title: Prospective Students
 ---
 I'm looking for enthusiastic students with strong computer science/math background who wish to enroll in our strong PhD program. Feel free to email me your CV and transcripts, and put "GSM:Graduate Studies Monash" in your email's subject. See [how to apply](https://www.monash.edu/graduate-research/study/apply) for the Monash application process and scholarships.
 
+Due to the large volume of emails, I may not be able to answer all of them; apologies! International undergrad students: please email me only if you have your own funding, as I do not have any funding to support interns.
+
 ## About my research group
 
 You and your research:
