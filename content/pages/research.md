@@ -1,23 +1,22 @@
 ---
 title: Research
+heading: Research Areas
 ---
-## Research Areas
-
 ### Agents
 
 *How do agents work together, and act in the physical world?*  
 <span class="note">Multi-agent systems · Embodied (physical) AI · World models · Social simulation</span>
 
-We study how agents should be organised to collaborate, and how embodied agents close the loop between perception, reasoning and action. We're also exploring world models that let agents anticipate the consequences of their actions, both physical and social.
+We study how agents should be organised to collaborate, and how embodied agents close the loop between perception, reasoning and action. We are exploring world models that let agents anticipate the consequences of their actions. We are also interested in active agents that eagerly interact with their environment to learn.
 
 See: [CARD](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fdc05db30de212a4137efd86208b6bf6-Abstract-Conference.html) (ICLR 26), [LiveCultureBench](https://aclanthology.org/2026.acl-long.1247/) (ACL 26), [Mini-BEHAVIOR-Gran](https://aclanthology.org/2026.emnlp-main.69/) (EMNLP 26), [TransAgents](https://aclanthology.org/2025.tacl-1.42/) (TACL 25)
 
 ### Reasoning
 
 *How can models reason in ways we can trust?*  
-<span class="note">Inference-time scaling · Reinforcement learning · Knowledge graphs · Causality · AI for science</span>
+<span class="note">Latent reasoning · Inference-time scaling · Reinforcement learning · Knowledge graphs · Causality · AI for science</span>
 
-We combine LLMs with reinforcement learning and structured knowledge, so their reasoning is more accurate, faithful and checkable.
+We take a neuro-symbolic approach, combining LLMs with structured knowledge such as knowledge graphs, so their reasoning is more faithful and checkable. We also study how models can reason in latent space and not only in words, and how to improve their reasoning through reinforcement learning and inference-time scaling. Another focus is causality: how well LLMs can discover causal relations and reason about them, including for scientific questions.
 
 See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [G-reasoner](https://proceedings.iclr.cc/paper_files/paper/2026/hash/67e2da8af2476c7441c881fc253042a6-Abstract-Conference.html) (ICLR 26), [Graph-constrained Reasoning](https://proceedings.mlr.press/v267/luo25t.html) (ICML 25), [IRIS](https://aclanthology.org/2025.acl-long.463/) (ACL 25)
 
@@ -26,7 +25,7 @@ See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [G-reasone
 *How do we keep AI safe, and true to what people intend?*  
 <span class="note">Multimodal safety · Privacy · Human intentions · Culture, norms and values</span>
 
-We find and fix failures in text, speech and multimodal models, and align models with people's intentions, values and cultures. We're starting to look at safety in the physical world.
+We find and fix failures in text, speech and multimodal/action models, and align models with people's intentions, values and cultures. We also look at safety in the physical world.
 
 See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [CultureInstruct](https://aclanthology.org/2025.naacl-long.465/) (NAACL 25)
 
@@ -35,7 +34,7 @@ See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](http
 *How do we make AI work for everyone, beyond English text?*  
 <span class="note">Machine translation · Low-resource languages · Speech · Vision</span>
 
-We extend models to more languages and dialects, and to speech, images and video.
+We extend models to more languages and dialects, and to speech, images and video. In speech, we also leverage paralinguistic information: not only what is said, but how it is said. We work with communities and annotators on language documentation, and on developing resources for under-resourced languages, e.g. the Silk Road languages.
 
 See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), [Persian Llama](https://aclanthology.org/2025.coling-main.594/) (COLING 25), [Conversational SimulMT](https://aclanthology.org/2025.iwslt-1.8/) (IWSLT 25), [NLP for Dialects](https://doi.org/10.1145/3712060) (ACM CSUR 25)
 
@@ -44,7 +43,7 @@ See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), 
 *How can models do more with less, and keep improving?*  
 <span class="note">Efficient inference · Data selection · Continual learning · Self-improvement</span>
 
-We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. Self-improvement is an early direction for us.
+We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. We also work on memory management, from compressing the memory models use during inference to how agents store, consolidate and reuse what they have learned. Self-improvement is an early direction for us.
 
 See: [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial)
 

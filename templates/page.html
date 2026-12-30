@@ -16,7 +16,7 @@
 {% endfor %}
 </nav>
 <main class="card">
-<h1>{{ page.title }}</h1>
+<h1>{{ page.heading or page.title }}</h1>
 {{ content | safe }}
 {% block extra %}{% endblock %}
 </main>
