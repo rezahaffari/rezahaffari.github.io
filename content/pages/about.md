@@ -69,9 +69,10 @@ Department of Data Science and AI, Faculty of Information Technology
 - Scalable Semi-Supervised Learning for Structured Prediction, National ICT Australia (NICTA), 49K, 2014-2015
 - Information Extraction from Pathology/Radiology Reports in Prostate Cancer, Monash University Strategic Seed Fund, 45K, 2013-2014
 
-## Awards
+## Awards and Recognition
 
-- Australia's Top Researcher in Computational Linguistics, The Australian's Research Magazine (2024 and 2025)
+- Australia's Top Researcher in Computational Linguistics, The Australian's Research Magazine (2025)
+- Australia's Top Researcher in Computational Linguistics, The Australian's Research Magazine (2024)
 - Best Student Paper Award, KDD (2023)
 - Honourable Mention, Best Long Paper Award, EACL (2021)
 - Best Paper Award, Australasian Language Technology Association Workshop (2018 and 2020)
