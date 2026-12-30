@@ -22,7 +22,7 @@ redirects:                    # old address: new page
   Publication/publication.html: publications/
   Publication/byYear.html: publications/
   Supervision/Supervision.html: team/
-  Tutorial/tutorial.html: research/
+  Tutorial/tutorial.html: teaching/
   Research/data.html: software/
   Teaching/teaching.html: teaching/
   Contact/contact.html: contact/
