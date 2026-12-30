@@ -15,27 +15,27 @@ hide_heading: true  # the page starts with its own section headings
 | Since | Name | Topic |
 |---|---|---|
 | 2026 | Zihao Chen (Monash University) | Distributed Agent Coordination and Planning |
-| 2026 | Rihui Jin (Monash University) | Table Reasoning, Document Understanding |
+| 2026 | Rihui Jin (Monash Suzhou, joint PhD) | Table Reasoning, Document Understanding |
 | 2026 | Qile Wan (Monash University) | AI for Science |
-| 2026 | Shenyu Zhang (Monash University) | Agent Memory, Self-Improving Agents |
+| 2026 | Shenyu Zhang (Monash Suzhou, joint PhD) | Agent Memory, Self-Improving Agents |
 | 2025 | Jiangnan Li (Monash University) | Reinforcement Learning, LLM Post-Training |
 | 2025 | Junnan Liu (Monash University) | LLM Reasoning, Agentic Systems |
-| 2025 | Hoang Ngo (Monash University) |  |
+| 2025 | Hoang Ngo (Monash University) | Safety of Multimodal Foundation Models |
 | 2025 | Yaling Shen (Monash University) | Model Personalisation |
 | 2024 | Pinaki Das (IITB-Monash) | Machine Translation |
 | 2024 | Viet Thanh Pham (Monash University) | Safety and Alignment of LLMs |
 | 2024 | Akide Liu (Monash University) | Efficient LLMs, Multimodal Foundation Models |
+| 2024 | Mona Golestan Far (Monash University) | Neuro-Symbolic AI, Knowledge Graphs, Reasoning in Foundation Models |
 | 2023 | Minghan Wang (Monash University) | Speech-text Foundation Models |
 | 2023 | Hao Yang (Monash University) | Safety and Alignment of Foundation Models |
-| 2023 | Tien Manh Luong (Monash University) | Speech-text Foundation Models |
 | 2023 | Farshad Noravesh (Monash University) | Biomedical Text Processing |
 | 2021 | Dongwon (Kelvin) Ryu (Monash University) | Text-based Interactive Games |
-| | Mona Golestan Far (Monash University) | Neuro-Symbolic AI, Knowledge Graphs, Reasoning in Foundation Models |
 
 ## Alumni
 
 | Years | Name | Topic | Next position |
 |---|---|---|---|
+| 2023–2026 | Tien Manh Luong (PhD, Monash University) | Speech-text Foundation Models |  |
 | 2026 | Shuo Huang (PhD, Monash University) | Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting |  |
 | 2021–2026 | Haolan Zhan (PhD, Monash University) | Advancing Dialogue Systems in Low-Resource Conditions: A Synthetic Data Generation Approach | Postdoctoral Research Fellow, University of Melbourne |
 | 2021–2026 | Shilin Qu (PhD, Monash University) | Scalable Hypergraph Learning: Message Passing, Prediction, and Construction |  |
