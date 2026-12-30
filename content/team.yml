@@ -6,7 +6,7 @@
 #   note:     optional, shown under the name.
 #   scholar:  optional, the part after "user=" in their Google Scholar address.
 #   website:  optional, their personal page, https://...
-#   photo:    optional, a file in static/images/team/. Ask the person first. Without one, initials are shown.
+#   photo:    optional, a square photo of the person, about 168 x 168 pixels, in static/images/team/. Ask the person first. Without one, initials are shown.
 #
 # Alumni, newest first
 #   next:     their next position after the group, as shown in the table.
@@ -38,6 +38,7 @@ current:
         topics: ["Socio-Cultural Safety and Alignment", "Federated Learning", "Effective Pretraining and Post-Training of Foundation Models"]
       - name: "Dr. Linhao Luo"
         since: 2024
+        photo: linhao-luo.jpg
         scholar: RO46HpcAAAAJ
         website: https://rmanluo.github.io/
         topics: ["Knowledge Graphs", "LLMs", "Reasoning"]
@@ -46,6 +47,7 @@ current:
         topics: ["Human-AI Collaboration and Trust", "AI for Science", "Translational AI"]
       - name: "Dr. Tongtong Wu"
         since: 2021
+        photo: tongtong-wu.jpg
         scholar: u1Qp8lUAAAAJ
         website: https://wutong8023.site/
         topics: ["Continual Learning and Self-Improvement", "Neuro-Symbolic and Coding Agents", "Multi-Agent Systems"]
@@ -81,6 +83,7 @@ current:
         topics: ["Safety of Multimodal Foundation Models"]
       - name: "Yaling Shen"
         since: 2025
+        photo: yaling-shen.jpg
         scholar: 0d25dmMAAAAJ
         website: https://elsieshen.github.io/
         topics: ["Model Personalisation"]
@@ -90,6 +93,7 @@ current:
         topics: ["Machine Translation"]
       - name: "Viet Thanh Pham"
         since: 2024
+        photo: viet-thanh-pham.jpg
         scholar: Q7LYPvoAAAAJ
         topics: ["Safety and Alignment of LLMs"]
       - name: "Akide Liu"
@@ -97,10 +101,12 @@ current:
         topics: ["Efficient LLMs", "Multimodal Foundation Models"]
       - name: "Mona Golestan Far"
         since: 2024
+        photo: mona-golestan-far.jpg
         scholar: 1DtTMkIAAAAJ
         topics: ["Neuro-Symbolic AI", "Knowledge Graphs", "Reasoning in Foundation Models"]
       - name: "Hao Yang"
         since: 2023
+        photo: hao-yang.jpg
         scholar: UZe8doYAAAAJ
         website: https://yanghao97.github.io/
         topics: ["Safety and Alignment of Foundation Models"]

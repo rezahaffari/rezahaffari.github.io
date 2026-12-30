@@ -51,7 +51,7 @@ img.photo { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 6p
 /* Team page */
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; margin: 0 0 28px; }
 @media (min-width: 601px) { .people.two { grid-template-columns: 1fr 1fr; } }
-.person { display: flex; gap: 14px; border: 1px solid var(--line); border-radius: 6px; padding: 16px; transition: border-color .2s; }
+.person { display: flex; gap: 12px; border: 1px solid var(--line); border-radius: 6px; padding: 14px; transition: border-color .2s; }
 .person:hover { border-color: var(--accent); }
 .person > div { min-width: 0; }
 main .person h3 { font-size: 16.5px; line-height: 1.35; margin: 0; }
@@ -60,8 +60,8 @@ main .person .note { font-size: 13.5px; line-height: 1.45; }
 main .person .topics { margin-top: 9px; }
 .person .topics a { color: var(--accent); }
 .person .topics span { border-style: dashed; }
-main .person .more { margin-top: 9px; font-size: 14.5px; }
-.avatar { flex: none; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+main .person .more { margin-top: 9px; font-size: 13.5px; }
+.avatar { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
 span.avatar { display: grid; place-items: center; background: var(--tint); color: var(--accent); border: 1px solid var(--line); font-weight: 600; }
 .earlier { margin: 14px 0 28px; }
 .earlier summary { color: var(--accent); cursor: pointer; font-weight: 500; padding: 6px 0; }
