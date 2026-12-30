@@ -7,8 +7,8 @@ hide_heading: true  # the page starts with its own section headings
 
 | Since | Name | Topic |
 |---|---|---|
-| 2025 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
 | 2025 | Dr. Minghan Wang (Monash University) | Socio-Cultural Safety and Alignment, Federated Learning, Effective Pretraining and Post-Training of Foundation Models |
+| 2024 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
 | 2024 | Dr. Naim Rastgoo (Monash University) | Human-AI Collaboration and Trust, AI for Science, Translational AI |
 | 2021 | Dr. Tongtong Wu (Monash University) | Continual Learning and Self-Improvement, Neuro-Symbolic and Coding Agents, Multi-Agent Systems |
 
@@ -16,7 +16,7 @@ hide_heading: true  # the page starts with its own section headings
 
 | Since | Name | Topic |
 |---|---|---|
-| 2026 | Zihao Chen (Monash University) | Distributed Agent Coordination and Planning |
+| 2026 | Zihao Chen (Monash University) | Multimodal Agents, Safety and Alignment |
 | 2026 | Rihui Jin (Monash Suzhou, joint PhD) | Table Reasoning, Document Understanding |
 | 2026 | Qile Wan (Monash University) | AI for Science |
 | 2026 | Shenyu Zhang (Monash Suzhou, joint PhD) | Agent Memory, Self-Improving Agents |
@@ -38,7 +38,7 @@ hide_heading: true  # the page starts with its own section headings
 |---|---|---|---|
 | 2023–2026 | Minghan Wang (PhD, Monash University) | Speech-text Foundation Models | Research Fellow, Monash University |
 | 2023–2026 | Tien Manh Luong (PhD, Monash University) | Speech-text Foundation Models |  |
-| 2026 | Shuo Huang (PhD, Monash University) | Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting |  |
+| 2023–2026 | Shuo Huang (PhD, Monash University) | Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting |  |
 | 2021–2026 | Haolan Zhan (PhD, Monash University) | Advancing Dialogue Systems in Low-Resource Conditions: A Synthetic Data Generation Approach | Postdoctoral Research Fellow, University of Melbourne |
 | 2021–2026 | Shilin Qu (PhD, Monash University) | Scalable Hypergraph Learning: Message Passing, Prediction, and Construction |  |
 | 2020–2026 | Tao Feng (PhD, Monash University) | Developing Open-Domain Dialogue Systems with Causal Insights |  |
