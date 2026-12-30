@@ -8,7 +8,7 @@ hide_heading: true  # the page starts with its own section headings
 | Since | Name | Topic |
 |---|---|---|
 | 2025 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
-| 2025 | Minghan Wang (Monash University) | Socio-Cultural Safety and Alignment, Federated Learning, Multi-Agent Systems |
+| 2025 | Dr. Minghan Wang (Monash University) | Socio-Cultural Safety and Alignment, Federated Learning, Multi-Agent Systems |
 | 2024 | Dr. Naim Rastgoo (Monash University) | Trustworthy AI, AI for Science |
 | 2021 | Dr. Tongtong Wu (Monash University) | Continual Learning and Self-Improvement, Neuro-Symbolic and Coding Agents, Multi-Agent Systems |
 
@@ -28,7 +28,6 @@ hide_heading: true  # the page starts with its own section headings
 | 2024 | Viet Thanh Pham (Monash University) | Safety and Alignment of LLMs |
 | 2024 | Akide Liu (Monash University) | Efficient LLMs, Multimodal Foundation Models |
 | 2024 | Mona Golestan Far (Monash University) | Neuro-Symbolic AI, Knowledge Graphs, Reasoning in Foundation Models |
-| 2023 | Minghan Wang (Monash University) | Speech-text Foundation Models |
 | 2023 | Hao Yang (Monash University) | Safety and Alignment of Foundation Models |
 | 2023 | Farshad Noravesh (Monash University) | Biomedical Text Processing |
 | 2021 | Dongwon (Kelvin) Ryu (Monash University) | Text-based Interactive Games |
@@ -37,6 +36,7 @@ hide_heading: true  # the page starts with its own section headings
 
 | Years | Name | Topic | Next position |
 |---|---|---|---|
+| 2023–2026 | Minghan Wang (PhD, Monash University) | Speech-text Foundation Models | Research Fellow, Monash University |
 | 2023–2026 | Tien Manh Luong (PhD, Monash University) | Speech-text Foundation Models |  |
 | 2026 | Shuo Huang (PhD, Monash University) | Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting |  |
 | 2021–2026 | Haolan Zhan (PhD, Monash University) | Advancing Dialogue Systems in Low-Resource Conditions: A Synthetic Data Generation Approach | Postdoctoral Research Fellow, University of Melbourne |
