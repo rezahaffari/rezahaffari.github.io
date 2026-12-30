@@ -49,9 +49,13 @@ See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), 
 *How can models do more with less, and keep improving?*  
 <span class="note">Efficient inference · Data selection · Continual learning · Memory · Self-improvement</span>
 
-We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. We work on memory management, from compressing the memory models use during inference to how agents store, consolidate and reuse what they have learned. We also develop agents that improve themselves over time.
+We design faster inference algorithms and serving systems, compress the memory models use during inference, and select the training data that matters most.
 
-See: When Does Memory Become Capability? (ICLR 27), [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial)
+We also study how models and agents keep learning over their lifetime. This means taking in new experiences quickly, merging them with what is already known, and recalling them accurately much later, without forgetting. Memory is central to this: we look at what to store, how to consolidate it, and when it turns into new capabilities. The longer-term goal is agents that improve themselves over time.
+
+See: [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25)
+
+On memory and lifelong learning: [LifeSpan Cognitive Systems](https://openreview.net/forum?id=LZ9FmeFeLV) (TMLR 25), When Does Memory Become Capability? (ICLR 27), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial), [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/) (ACML 26 Tutorial)
 
 See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
 
