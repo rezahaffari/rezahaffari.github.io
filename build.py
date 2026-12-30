@@ -184,7 +184,7 @@ def view(e, me):
     words = " ".join([title, venue, f["year"], *(n["name"] for n in names), *topics])
     return {"key": e["key"], "title": title, "url": url, "authors": names, "venue": venue, "year": int(f["year"]),
             "award": plain(f.get("award", "")), "note": plain(f.get("note", "")),
-            "tags": " ".join(k for k in ("award", "code", "data") if f.get(k)), "bibtex": to_bibtex(e),
+            "bibtex": to_bibtex(e),
             "topics": [(t, slug(t)) for t in topics], "links": links, "search": words.lower(),
             "preprint": e["type"] in ("misc", "unpublished") or "arxiv" in venue.lower()}
 

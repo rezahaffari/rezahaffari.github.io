@@ -6,13 +6,11 @@
   var areas = [].slice.call(document.querySelectorAll("#areas button")), clear = document.getElementById("clear");
   var chips = [].slice.call(document.querySelectorAll(".topics a")), names = {}, topic = "";
   areas.concat(chips).forEach(function (x) { names[x.dataset.topic] = x.textContent.trim(); });
-  var tag = "", buttons = [].slice.call(document.querySelectorAll("#filters button"));
 
   function show() {
     var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
     papers.forEach(function (li) {
       li.hidden = (topic && li.dataset.topics.split(" ").indexOf(topic) < 0) ||
-        (tag && li.dataset.tags.split(" ").indexOf(tag) < 0) ||
         !words.every(function (w) { return li.dataset.search.indexOf(w) >= 0; });
       if (!li.hidden) n++;
     });
@@ -20,10 +18,9 @@
       s.hidden = !s.querySelector(".pubs > li:not([hidden])");
       document.querySelector('.years a[href="#' + s.id + '"]').hidden = s.hidden;
     });
-    buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.tag === tag)); });
     areas.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.topic === topic)); });
     chips.forEach(function (x) { x.classList.toggle("on", x.dataset.topic === topic); });
-    clear.hidden = !(words.length || tag || topic);
+    clear.hidden = !(words.length || topic);
     count.textContent = clear.hidden ? "" : n + (n === 1 ? " paper" : " papers") + (topic ? " on " + names[topic] : "");
   }
   function pick(id) {
@@ -34,11 +31,8 @@
   document.addEventListener("click", function (e) {
     var b = e.target.closest("button, .topics a");
     if (!b) return;
-    if (b.matches("#filters button")) {
-      tag = b.dataset.tag;
-      show();
-    } else if (b === clear) {
-      tag = q.value = "";
+    if (b === clear) {
+      q.value = "";
       pick("");
     } else if (b.matches("#areas button")) {
       pick(b.dataset.topic);

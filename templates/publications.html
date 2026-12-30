@@ -8,12 +8,6 @@
 </div>
 <div id="tools" hidden>
 <input id="q" type="search" placeholder="Title, author, venue, year or topic" aria-label="Search publications">
-<div id="filters" role="group" aria-label="Filter papers">
-<button type="button" data-tag="" aria-pressed="true">All</button>
-<button type="button" data-tag="award" aria-pressed="false">Awards</button>
-<button type="button" data-tag="code" aria-pressed="false">With code</button>
-<button type="button" data-tag="data" aria-pressed="false">With data</button>
-</div>
 <div id="areas" role="group" aria-label="Research areas">
 {% for g in areas %}
 <button type="button" data-topic="{{ g.id }}" aria-pressed="false"><span class="icon icon-{{ g.id }}"></span> {{ g.name }}</button>
@@ -26,7 +20,7 @@
 <h2>{{ year }}</h2>
 <ol class="pubs">
 {% for p in papers %}
-<li id="{{ p.key }}" value="{{ loop.index }}" data-search="{{ p.search }}" data-tags="{{ p.tags }}" data-topics="{{ p.topic_ids }}">
+<li id="{{ p.key }}" value="{{ loop.index }}" data-search="{{ p.search }}" data-topics="{{ p.topic_ids }}">
 <div>{% for a in p.authors %}{% if a.me %}<u>{{ a.name }}</u>{% else %}{{ a.name }}{% endif %}{{ ", " if not loop.last }}{% endfor %}.</div>
 <div>{% if p.url %}<a class="title" href="{{ p.url }}">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}
  <span class="nowrap">(<button type="button" class="bib" aria-expanded="false">BibTeX</button></span>{% for label, url in p.links %}, <a href="{{ url }}">{{ label }}</a>{% endfor %})</div>
