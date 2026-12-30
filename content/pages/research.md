@@ -23,11 +23,17 @@ See: [GTS](https://aclanthology.org/2026.emnlp-main.341/) (EMNLP 26), [G-reasone
 ### Safety and Alignment
 
 *How do we keep AI safe, and true to what people intend?*  
-<span class="note">Multimodal safety · Privacy · Human intentions · Culture, norms and values</span>
+<span class="note">Multimodal safety · Privacy · Human intentions · Personalisation · Culture, norms and values</span>
 
 We find and fix failures in text, speech and multimodal/action models, and align models with people's intentions, values and cultures. We also look at safety in the physical world.
 
-See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [CultureInstruct](https://aclanthology.org/2025.naacl-long.465/) (NAACL 25)
+For audio-text models, we study how they can be attacked, and how to make them safer without refusing harmless requests. We also personalise models when a user's objectives compete with each other.
+
+Socio-cultural alignment is a particular focus: whether agents respect cultural norms while completing their tasks, and how models can represent differing views across populations instead of a single consensus.
+
+See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](https://aclanthology.org/2026.eacl-long.299/) (EACL 26), [Audio Is the Achilles' Heel](https://aclanthology.org/2025.naacl-long.470/) (NAACL 25), [Balancing Safety and Over-Rejection](https://aclanthology.org/2025.emnlp-main.510/) (EMNLP 25), [MATO](https://arxiv.org/abs/2605.25342) (arXiv 26)
+
+On socio-cultural alignment: [LiveCultureBench](https://aclanthology.org/2026.acl-long.1247/) (ACL 26), [Distributional Alignment under Domain Shift](https://aclanthology.org/2026.findings-acl.1026/) (ACL 26 Findings), [CultureInstruct](https://aclanthology.org/2025.naacl-long.465/) (NAACL 25)
 
 ### Languages and Modalities
 
