@@ -193,39 +193,31 @@ def load_team():
     return yaml.safe_load((ROOT / "content/team.yml").read_text("utf-8"))
 
 
-def team_view(pubs, topics, used):
-    """Adds paper counts, topic links and the summary of next positions to content/team.yml."""
+def team_view(topics, used):
+    """Adds initials and topic links to content/team.yml."""
     team, errors = load_team(), []
     ids = {g["name"].lower(): g["id"] for g in topics if any(t["research_page"] for t in g["topics"])}
     ids.update({t["name"].lower(): slug(t["name"]) if t["name"] in used else "" for g in topics for t in g["topics"]})
-    counts = collections.Counter(n for p in pubs for n in {a["name"] for a in p["authors"]})
     for text, label in team["topic_links"].items():
         if label.lower() not in ids:
             errors.append(f"team.yml: {text!r} links to {label!r}, which is not in topics.yml")
     for g in team["current"]:
         for p in g["people"]:
             bare = re.sub(r"^Dr\.\s+|\s*\(.*?\)", "", p["name"])
-            p["author"] = p.get("papers", bare)
-            p["count"] = counts[p["author"]]
-            if "papers" in p and not p["count"]:
-                errors.append(f"team.yml: no papers by {p['papers']!r}")
+            if not re.fullmatch(r"[\w-]{12}", p.get("scholar", "xxxxxxxxxxxx")) or not p.get("website", "https://").startswith("http"):
+                errors.append(f"team.yml: check the scholar or website of {p['name']}")
             if p.get("photo") and not (ROOT / "static/images/team" / p["photo"]).exists():
                 errors.append(f"team.yml: static/images/team/{p['photo']} is missing")
             words = bare.split()
             p["initials"] = words[0][0] + words[-1][0]
             p["topic_ids"] = [(t, ids.get(team["topic_links"].get(t, t).lower())) for t in p["topics"]]
-    for a in team["alumni"]:
-        if ("place" in a) != ("group" in a) or a.get("group", "university") not in ("university", "industry"):
-            errors.append(f"team.yml: {a['name']} needs both place and group (university or industry)")
     if errors:
         sys.exit("Please fix the content first:\n  - " + "\n  - ".join(errors))
-    places = [(title, collections.Counter(a["place"] for a in team["alumni"] if a.get("group") == kind).most_common())
-              for title, kind in (("Universities", "university"), ("Industry and institutes", "industry"))]
     # The table opens with the people who left in the latest years; the rest are one click away.
     last = lambda a: int(re.findall(r"\d{4}", str(a["years"]))[-1])
     newest = max(map(last, team["alumni"]))
     recent = [a for a in team["alumni"] if last(a) >= newest - 2]
-    return dict(team=team, places=places, recent=recent, earlier=[a for a in team["alumni"] if a not in recent])
+    return dict(team=team, recent=recent, earlier=[a for a in team["alumni"] if a not in recent])
 
 
 def build():
@@ -260,7 +252,7 @@ def build():
             f'<li><a href="{root}publications/?topic={slug(html.unescape(m[1]))}">{m[1]}</a></li>'
             if html.unescape(m[1]) in used else m[0]), d[0]), content)
         if "[[team]]" in content:
-            people = env.get_template("team.html").render(root=root, **team_view(pubs, groups, used))
+            people = env.get_template("team.html").render(root=root, **team_view(groups, used))
             content = content.replace("<p>[[team]]</p>", people)
         ctx = dict(site=site, page=page, slug="" if home else src.stem, root=root,
                    content=content, sections=sections, areas=areas)

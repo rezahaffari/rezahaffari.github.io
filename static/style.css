@@ -63,12 +63,6 @@ main .person .topics { margin-top: 9px; }
 main .person .more { margin-top: 9px; font-size: 14.5px; }
 .avatar { flex: none; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
 span.avatar { display: grid; place-items: center; background: var(--tint); color: var(--accent); border: 1px solid var(--line); font-weight: 600; }
-main h3.next { margin: 0 0 10px; font-size: 17px; }
-.nextgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 28px; margin: 0 0 22px; }
-main .nextgrid p { margin: 0 0 8px; color: var(--muted); font-size: 14.5px; }
-.nextgrid ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 0; margin: 0; }
-.nextgrid li { margin: 0; background: var(--tint); border-radius: 12px; padding: 2px 11px; font-size: 13.5px; }
-.nextgrid li strong { color: var(--accent); }
 .earlier { margin: 14px 0 28px; }
 .earlier summary { color: var(--accent); cursor: pointer; font-weight: 500; padding: 6px 0; }
 /* Research page */
