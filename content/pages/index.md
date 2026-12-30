@@ -17,11 +17,7 @@ You can find more details on the [research page](/research/) and the [publicatio
 
 ## News
 
-- Four papers accepted to ICLR 2027, on agentic orchestration, on-policy distillation, memory evolution and recursive self-improvement:
-    - [Stochastic Teacher Intervention for Agentic On-Policy Distillation](https://arxiv.org/abs/2610.10878)
-    - [E³-Orch: Towards Effective, Efficient, and Extensible Agentic Orchestration with Reinforcement Learning](https://arxiv.org/abs/2608.04588)
-    - When Does Memory Become Capability? Agent Self-Improvement through Memory Evolution and Consolidation
-    - Gen-RSI: Recursive Self-Improvement of Physical Video Generators through World Proxies
+- Four papers accepted to ICLR 2027, on agentic orchestration, on-policy distillation, memory evolution and recursive self-improvement.
 - Our recent tutorial at ACML 2026: [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/).
 - I co-chaired the Industry Track at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
 - We presented a tutorial on [Continual Learning of Large Language Models](https://monashnlp.github.io/monashnlp/cl4llm/) at EMNLP 2025.
