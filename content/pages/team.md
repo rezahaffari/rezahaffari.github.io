@@ -1,5 +1,6 @@
 ---
-title: Research Team
+title: Team
+hide_heading: true  # the page starts with its own section headings
 ---
 
 ## Postdoctoral Fellows
@@ -13,7 +14,14 @@ title: Research Team
 
 | Since | Name | Topic |
 |---|---|---|
-| | Junnan Liu (Monash University) | LLM Reasoning, Agentic Systems |
+| 2026 | Zihao Chen (Monash University) | Distributed Agent Coordination and Planning |
+| 2026 | Rihui Jin (Monash University) | Table Reasoning, Document Understanding |
+| 2026 | Qile Wan (Monash University) | AI for Science |
+| 2026 | Shenyu Zhang (Monash University) | Agent Memory, Self-Improving Agents |
+| 2025 | Jiangnan Li (Monash University) | Reinforcement Learning, LLM Post-Training |
+| 2025 | Junnan Liu (Monash University) | LLM Reasoning, Agentic Systems |
+| 2025 | Hoang Ngo (Monash University) |  |
+| 2025 | Yaling Shen (Monash University) | Model Personalisation |
 | 2024 | Pinaki Das (IITB-Monash) | Machine Translation |
 | 2024 | Viet Thanh Pham (Monash University) | Safety and Alignment of LLMs |
 | 2024 | Akide Liu (Monash University) | Efficient LLMs, Multimodal Foundation Models |
@@ -22,6 +30,7 @@ title: Research Team
 | 2023 | Tien Manh Luong (Monash University) | Speech-text Foundation Models |
 | 2023 | Farshad Noravesh (Monash University) | Biomedical Text Processing |
 | 2021 | Dongwon (Kelvin) Ryu (Monash University) | Text-based Interactive Games |
+| | Mona Golestan Far (Monash University) | Neuro-Symbolic AI, Knowledge Graphs, Reasoning in Foundation Models |
 
 ## Alumni
 
