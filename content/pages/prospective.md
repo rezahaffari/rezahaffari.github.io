@@ -1,7 +1,7 @@
 ---
 title: Prospective Students
 ---
-I'm looking for enthusiastic students with strong computer science/math background who wish to enroll in our strong PhD program. Feel free to email me your CV and transcripts, and put "GSM:Graduate Studies Monash" in your email's subject. [Click here](http://www.monash.edu.au/migr/) for information about the Monash application process and scholarships.
+I'm looking for enthusiastic students with strong computer science/math background who wish to enroll in our strong PhD program. Feel free to email me your CV and transcripts, and put "GSM:Graduate Studies Monash" in your email's subject. See [how to apply](https://www.monash.edu/graduate-research/study/apply) for the Monash application process and scholarships.
 
 ## About my research group
 
@@ -19,6 +19,6 @@ You and your research:
 
 ## About the university
 
-[Monash University](https://en.wikipedia.org/wiki/Monash_University) is one of the top universities in Australia, located in the beautiful city of Melbourne. Monash enrols approximately 39,000 undergraduate and 16,000 graduate students from Australia and the world, making it the largest university in Australia.
+[Monash University](https://en.wikipedia.org/wiki/Monash_University) is one of the top universities in Australia, located in the beautiful city of Melbourne.
 
-[Melbourne](https://en.wikipedia.org/wiki/Melbourne) is a vibrant and multicultural city. Consistently ranked as one of the world's three most liveable cities by the Economist Intelligence Unit, Melbourne is Australia's fastest growing capital city.
+[Melbourne](https://en.wikipedia.org/wiki/Melbourne) is a vibrant and multicultural city.
