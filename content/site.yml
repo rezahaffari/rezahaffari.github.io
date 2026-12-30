@@ -6,14 +6,13 @@ disclaimer: This page, its content and style, are the responsibility of the auth
 
 nav:                          # label: page (file name in content/pages, "" is the home page)
   Home: ""
-  About: about
   Research: research
   Publications: publications
   Team: team
   Datasets: datasets
   Software: software
   Teaching: teaching
-  Contact: contact
+  About & Contact: about
 
 redirects:                    # old address: new page
   HomePage/HomePage.html: ""
@@ -26,5 +25,5 @@ redirects:                    # old address: new page
   Tutorial/tutorial.html: teaching/
   Research/data.html: software/
   Teaching/teaching.html: teaching/
-  Contact/contact.html: contact/
+  Contact/contact.html: about/
   Propsective/propsective.html: prospective/
