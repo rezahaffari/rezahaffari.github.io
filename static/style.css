@@ -80,14 +80,8 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px
 #q { width: 100%; max-width: 500px; font: inherit; padding: 9px 14px; border: 1px solid var(--muted); border-radius: 4px; background: var(--card); color: var(--text); }
 #count { min-height: 1.6em; margin: 8px 0 0; color: var(--muted); }
 main .year h2 { font-size: 20px; border: 0; padding: 0; margin: 18px 0 12px; }
-.years { display: flex; flex-direction: row-reverse; align-items: flex-end; min-height: 108px; gap: 4px; margin: 0 0 18px; font-size: 12px; }
-.years a { flex: 1; text-align: center; color: var(--muted); line-height: 1.5; }
-.years a:hover { color: var(--accent); text-decoration: none; }
-.years span { display: block; }
-.years .bar { min-height: 3px; background: var(--accent); opacity: .55; border-radius: 3px 3px 0 0; transition: opacity .2s, height .3s; }
-.years a:hover .bar { opacity: 1; }
-#featured .areas strong { font-size: 15px; line-height: 1.35; margin: 4px 0; }
-#featured .note { font-size: 12.5px; }
+.years { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 14px; }
+.years a[hidden] { display: none; }
 #filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
 #filters button { font: inherit; font-size: 14px; padding: 4px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--text); cursor: pointer; transition: all .2s; }
 #filters button:hover { border-color: var(--accent); color: var(--accent); }
@@ -115,9 +109,6 @@ u { text-underline-offset: 2px; }
   main { padding: 22px 18px 26px; }
   img.photo { width: 110px; margin-left: 16px; }
   nav a { padding: 8px 10px; }
-  .years { flex-flow: row wrap; min-height: 0; gap: 6px 14px; font-size: 15px; }
-  .years a { flex: none; color: var(--accent); }
-  .years .bar, .years .n, .years a.none { display: none; }
   thead { display: none; }
   table, tbody, tr, td { display: block; }
   tr { padding: 10px 0; border-bottom: 1px solid var(--line); }

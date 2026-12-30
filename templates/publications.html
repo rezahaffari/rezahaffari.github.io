@@ -1,19 +1,9 @@
 {% extends "page.html" %}
 {% block extra %}
 <p>Also see <a href="{{ site.scholar }}">Google Scholar</a> for the most up-to-date list.</p>
-<div id="featured">
-<h2>Highlights</h2>
-<div class="areas">
-{% for p in featured %}
-<a href="{{ p.url }}"><span class="note">{{ p.short }}{% if p.award %} · {{ p.award }}{% endif %}</span><strong>{{ p.title }}</strong><span>{{ p.featured }}</span></a>
-{% endfor %}
-</div>
-</div>
-<h2>All papers</h2>
-{% set most = sections | map(attribute=1) | map("length") | max %}
 <div class="years" role="navigation" aria-label="Publications by year">
 {% for year, papers in sections %}
-<a href="#y{{ year }}" title="{{ papers | length }} paper{{ "s" if papers | length > 1 }} in {{ year }}"><span class="n">{{ papers | length }}</span><span class="bar" style="height: {{ (papers | length * 70 / most) | round | int }}px"></span><span>{{ year }}</span></a>
+<a href="#y{{ year }}">{{ year }}</a>
 {% endfor %}
 </div>
 <div id="tools" hidden>

@@ -4,7 +4,6 @@
   var sections = [].slice.call(document.querySelectorAll(".year"));
 
   var tag = "", buttons = [].slice.call(document.querySelectorAll("#filters button"));
-  var featured = document.getElementById("featured");
 
   function show() {
     var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
@@ -13,17 +12,10 @@
         !words.every(function (w) { return li.dataset.search.indexOf(w) >= 0; });
       if (!li.hidden) n++;
     });
-    var counts = sections.map(function (s) { return s.querySelectorAll(".pubs > li:not([hidden])").length; });
-    var most = Math.max.apply(null, counts) || 1;
-    sections.forEach(function (s, i) {
-      var link = document.querySelector('.years a[href="#' + s.id + '"]');
-      s.hidden = !counts[i];
-      link.classList.toggle("none", !counts[i]);
-      link.title = counts[i] + (counts[i] === 1 ? " paper" : " papers") + " in " + s.id.slice(1);
-      link.querySelector(".n").textContent = counts[i];
-      link.querySelector(".bar").style.height = Math.round(counts[i] * 70 / most) + "px";
+    sections.forEach(function (s) {
+      s.hidden = !s.querySelector(".pubs > li:not([hidden])");
+      document.querySelector('.years a[href="#' + s.id + '"]').hidden = s.hidden;
     });
-    featured.hidden = !!(words.length || tag);
     count.textContent = words.length || tag ? n + (n === 1 ? " paper" : " papers") : "";
   }
   document.addEventListener("click", function (e) {
