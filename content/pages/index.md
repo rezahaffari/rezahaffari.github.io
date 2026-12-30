@@ -13,6 +13,8 @@ I am a Professor in the [Department of Data Science and AI](https://www.monash.e
 
 ## News
 
+<div class="news" tabindex="0" role="region" aria-label="News" markdown="1">
+
 - **Dec 2026:** Four papers accepted to ICLR 2027, on agentic orchestration, on-policy distillation, memory evolution and recursive self-improvement. Congratulations to all my co-authors, students and collaborators!
 - **Dec 2026:** Two of our ARC Discovery Projects have been funded: *Contextual Safety and Alignment of Audio-Text Large Language Models*, and *Active and Auditable Visual Reasoning for Embodied Artificial Intelligence*. We are thankful to the Australian Research Council (ARC) for supporting our research.
 - **Dec 2026:** We presented a tutorial at ACML 2026: [From Continual Learning to Self-Evolving Agents](https://wutong8023.site/acml2026-self-evolving-agents/).
@@ -21,16 +23,12 @@ I am a Professor in the [Department of Data Science and AI](https://www.monash.e
 - **Oct 2026:** Congratulations to Linhao Luo on the 2027 [CORE Award for the Australasian Distinguished Doctoral Dissertation](https://www.core.edu.au/past-award-recipients).
 - **Oct 2026:** I co-chaired the Industry Track at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
 - **Sep 2026:** Two papers accepted to NeurIPS 2026, on personalised alignment of LLMs and active visual reasoning for embodied agents.
-
-<details markdown="1">
-<summary>Older news</summary>
-
 - **Nov 2025:** Named Australia's top researcher in Computational Linguistics for the second year running.
 - **Nov 2025:** We presented a tutorial on [Continual Learning of Large Language Models](https://monashnlp.github.io/monashnlp/cl4llm/) at EMNLP 2025.
 - **Aug 2024:** Our [multi-agent approach to machine translation of long context (TransAgents)](https://arxiv.org/abs/2405.11804) is covered in [Andrew Ng's newsletter](https://www.deeplearning.ai/the-batch/issue-262/).
 - **Aug 2024:** Our team presented 3 papers/posters + 1 tutorial at ACL 2024! You can obtain the slides and resources of the tutorial on [Presentation Matters: How to Communicate Science in the NLP Venues and in the Wild?](https://github.com/rezahaffari/acl24-tut-nlp-communication)
 
-</details>
+</div>
 
 ## Research
 

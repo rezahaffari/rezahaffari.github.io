@@ -40,7 +40,9 @@ main li { margin-bottom: 5px; }
 img.photo { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 6px; }
 .callout { background: var(--tint); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 16px; margin: 0 0 16px; display: flow-root; }
 .callout p { margin: 0; }
-summary { color: var(--accent); cursor: pointer; margin-bottom: 8px; }
+.news { max-height: 340px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); padding: 14px 16px 10px 0; }
+.news ul { margin: 0; }
+@media print { .news { max-height: none; } }
 table { border-collapse: collapse; width: 100%; }
 th { text-align: left; }
 td, th { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
