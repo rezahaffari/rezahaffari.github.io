@@ -15,7 +15,7 @@ See: [CARD](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fdc05db30de2
 ### Reasoning
 
 *How can models reason in ways we can trust?*  
-<span class="note">Inference-time scaling · Reinforcement learning · Knowledge graphs · Causality</span>
+<span class="note">Inference-time scaling · Reinforcement learning · Knowledge graphs · Causality · AI for science</span>
 
 We combine LLMs with reinforcement learning and structured knowledge, so their reasoning is more accurate, faithful and checkable.
 
