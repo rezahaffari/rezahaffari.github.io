@@ -192,7 +192,7 @@ We also study how models and agents keep learning over their lifetime: taking in
 
 Selected papers
 
-- [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) <span class="note">NeurIPS 24</span>
+- [MiniCache](https://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) <span class="note">NeurIPS 24</span>
 - [SCAR](https://aclanthology.org/2025.acl-long.625/) <span class="note">ACL 25</span>
 - [MoE LLM Serving](https://arxiv.org/abs/2606.15177) <span class="note">arXiv 26</span>
 

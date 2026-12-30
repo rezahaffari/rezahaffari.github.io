@@ -12,6 +12,6 @@ hide_heading: true  # the page starts with its own section headings
 
 ## Advice for Postgraduate/PhD Students
 
-- [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html) (Richard Hamming)
-- [Advice to a Beginning Graduate Student](http://www.cs.cmu.edu/~mblum/research/pdf/grad.html) (Manuel Blum)
-- [Advice for Research Students](http://www.cs.jhu.edu/~jason/advice) (Jason Eisner)
+- [You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) (Richard Hamming)
+- [Advice to a Beginning Graduate Student](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html) (Manuel Blum)
+- [Advice for Research Students](https://www.cs.jhu.edu/~jason/advice) (Jason Eisner)

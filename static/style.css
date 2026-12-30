@@ -132,6 +132,7 @@ u { text-underline-offset: 2px; }
   main { padding: 22px 18px 26px; }
   img.photo { width: 110px; margin-left: 16px; }
   nav a { padding: 8px 10px; }
+  .award { white-space: normal; }
   thead { display: none; }
   table, tbody, tr, td { display: block; }
   tr { padding: 10px 0; border-bottom: 1px solid var(--line); }

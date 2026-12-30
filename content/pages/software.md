@@ -5,7 +5,7 @@ hide_heading: true  # the page starts with its own section headings
 ## Agents, reasoning and knowledge graphs
 
 - **CARD** (ICLR 2026): designs how agents in a multi-agent system are connected, depending on the setting. [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fdc05db30de212a4137efd86208b6bf6-Abstract-Conference.html), [Code](https://github.com/Warma10032/CARD)
-- **GFM-RAG** (NeurIPS 2025): a graph foundation model for retrieval-augmented generation. [Paper](http://papers.nips.cc/paper_files/paper/2025/hash/33ca0b1102b54c191a9a45a05adafaf4-Abstract-Conference.html), [Code](https://github.com/RManLuo/gfm-rag)
+- **GFM-RAG** (NeurIPS 2025): a graph foundation model for retrieval-augmented generation. [Paper](https://papers.nips.cc/paper_files/paper/2025/hash/33ca0b1102b54c191a9a45a05adafaf4-Abstract-Conference.html), [Code](https://github.com/RManLuo/gfm-rag)
 - **GCR** (ICML 2025): graph-constrained reasoning, which keeps an LLM's reasoning faithful to a knowledge graph. [Paper](https://proceedings.mlr.press/v267/luo25t.html), [Code](https://github.com/RManLuo/graph-constrained-reasoning)
 - **ChatRule** (PAKDD 2025): mines logical rules with LLMs for knowledge graph reasoning. [Paper](https://doi.org/10.1007/978-981-96-8173-0_25), [Code](https://github.com/RManLuo/ChatRule)
 - **SituatedThinker** (arXiv 2025): grounds LLM reasoning in real-world information. [Paper](https://arxiv.org/abs/2505.19300), [Code](https://github.com/jnanliu/SituatedThinker)
@@ -27,7 +27,7 @@ hide_heading: true  # the page starts with its own section headings
 - **LLE** (EMNLP 2021): a lifelong explainer for lifelong learners. [Paper](https://aclanthology.org/2021.emnlp-main.233/), [Code](https://github.com/situsnow/LLE)
 - **CML** (AAAI 2021): curriculum-meta learning for continual relation extraction. [Paper](https://doi.org/10.1609/aaai.v35i12.17241), [Code](https://github.com/wutong8023/AAAI_CML)
 - **SemCo** (CVPR 2021): semi-supervised learning with label grouping and co-training. [Paper](https://openaccess.thecvf.com/content/CVPR2021/html/Nassar_All_Labels_Are_Not_Created_Equal_Enhancing_Semi-Supervision_via_Label_CVPR_2021_paper.html), [Code](https://github.com/islam-nassar/semco)
-- **iDARTS** (ICML 2021): differentiable neural architecture search. [Paper](http://proceedings.mlr.press/v139/zhang21s.html), [Code](https://github.com/MiaoZhang0525/iDARTS)
+- **iDARTS** (ICML 2021): differentiable neural architecture search. [Paper](https://proceedings.mlr.press/v139/zhang21s.html), [Code](https://github.com/MiaoZhang0525/iDARTS)
 - **ALIL** (ACL 2018): learns how to actively learn, using deep imitation learning. [Paper](https://aclanthology.org/P18-1174/), [Code](https://github.com/Grayming/ALIL)
 
 ## Machine translation
@@ -41,7 +41,7 @@ hide_heading: true  # the page starts with its own section headings
 
 ## Language modelling and text processing
 
-- **Koala** (EMNLP Demos 2023): searches large pre-training corpora, to measure how much they overlap with other text. [Paper](https://aclanthology.org/2023.emnlp-demo.7/), [Website](https://koala-index.erc.monash.edu/)
+- **Koala** (EMNLP Demos 2023): searches large pre-training corpora, to measure how much they overlap with other text. [Paper](https://aclanthology.org/2023.emnlp-demo.7/)
 - **CAREL-VAE** (EMNLP Findings 2024): extracts pairs of emotions and their causes across domains. [Paper](https://aclanthology.org/2024.findings-emnlp.476/), [Code](https://github.com/tk1363704/CAREL-VAE)
 - **SummPip** (SIGIR 2020): unsupervised summarisation of multiple documents. [Paper](https://doi.org/10.1145/3397271.3401327), [Code](https://github.com/mingzi151/SummPip)
 - **Graph2Seq** (ACL 2018): graph-to-sequence learning with gated graph neural networks. [Paper](https://aclanthology.org/P18-1026/), [Code](https://github.com/beckdaniel/acl2018_graph2seq)
@@ -63,5 +63,5 @@ hide_heading: true  # the page starts with its own section headings
 
 ## Computational biology
 
-- **HIT'nDRIVE** (Genome Research 2017): finds the genes that drive cancer in individual patients. [Paper](http://genome.cshlp.org/content/early/2017/07/18/gr.221218.117), [Code](https://github.com/sfu-compbio/hitndrive)
-- **DriverNet** (Genome Biology 2012): finds driver mutations in cancer from their effect on gene expression. [Paper](http://genomebiology.com/2012/13/12/R124/abstract), [Code](https://github.com/shahcompbio/drivernet)
+- **HIT'nDRIVE** (Genome Research 2017): finds the genes that drive cancer in individual patients. [Paper](https://doi.org/10.1101/gr.221218.117), [Code](https://github.com/sfu-compbio/hitndrive)
+- **DriverNet** (Genome Biology 2012): finds driver mutations in cancer from their effect on gene expression. [Paper](https://doi.org/10.1186/gb-2012-13-12-r124), [Code](https://github.com/shahcompbio/drivernet)
