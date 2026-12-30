@@ -35,7 +35,7 @@ Department of Data Science and AI, Faculty of Information Technology
 - MEng in Artificial Intelligence and Robotics, Sharif University of Technology, Iran, 2002
 - BEng in Software Engineering, Sharif University of Technology, Iran, 2000
 
-## Recent Grants and Projects
+## Grants and Projects
 
 - Contextual Safety and Alignment of Audio-Text Large Language Models, ARC DP, 595K, from 2027
 - Active and Auditable Visual Reasoning for Embodied Artificial Intelligence, ARC DP, 701K, from 2027
@@ -58,9 +58,16 @@ Department of Data Science and AI, Faculty of Information Technology
 - Innovative use of AI for antifungal stewardship in patients with blood cancer, Medical Research Future Fund (MRFF), 180K, 2019-2020
 - Effective Multi-Task Learning for Neural Machine Translation, Amazon Faculty Research Award, 113K, 2019-2020
 - Effective Learning of Document Neural Machine Translation, Google Faculty Research Award, 100K, 2019-2020
+- Research Gift, Adobe Research, 10K, 2019
 - Document Machine Translation as Deep Structured Prediction, Google Faculty Research Award, 120K, 2018-2019
 - Explaining the outcomes of complex models, 430K, ARC DP, 2018-2022
+- GPU Grant, Nvidia, 2017
+- Improving the Quality of Primary Health Care for TAC Clients, Transport Accident Commission, 173K, 2016-2017
+- Data Analysis of Victoria Police Incident and Injuries Data, Victoria Police, 65K, 2016-2017
 - Learning Deep Semantics for Automatic Translation between Human Languages, ARC DP, 450K, 2015-2018
+- Large-scale Qualitative Data Analysis, Government of Victoria, 65K, 2014-2015
+- Scalable Semi-Supervised Learning for Structured Prediction, National ICT Australia (NICTA), 49K, 2014-2015
+- Information Extraction from Pathology/Radiology Reports in Prostate Cancer, Monash University Strategic Seed Fund, 45K, 2013-2014
 
 ## Awards
 
@@ -72,16 +79,6 @@ Department of Data Science and AI, Faculty of Information Technology
 - Dean's Award for Excellence in Research, Monash University (2019)
 - Best (Student) Paper Award, Australasian Language Technology Association Workshop (2016)
 - Dean's Award for Excellence in Research by an Early Career Researcher, Monash University; A$10K (2012)
-
-## Earlier Grants
-
-- Research Gift from Adobe Research; A$10K (2019)
-- Nvidia GPU Grant (2017)
-- Improving the Quality of Primary Health Care for TAC Clients, Transport Accident Commission; A$173K (2016-2017)
-- Victoria Police; A$65K (2016-2017)
-- Government of Victoria; A$65K (2014-2015)
-- National ICT Australia (NICTA); A$49K (2014-2015)
-- Strategic Grant Seed Fund, Monash University; A$45K (2013-2014)
 
 ## Professional Service
 
