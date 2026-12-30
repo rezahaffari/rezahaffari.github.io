@@ -5,7 +5,7 @@ heading: Research Areas
 ### Agents
 
 *How do agents work together, and act in the physical world?*  
-<span class="note">Multi-agent systems · Embodied (physical) AI · World models · Social simulation</span>
+<span class="note">Multi-agent systems · Embodied (physical) AI · Active agents · World models · Social simulation</span>
 
 We study how agents should be organised to collaborate, and how embodied agents close the loop between perception, reasoning and action. We are exploring world models that let agents anticipate the consequences of their actions. We are also interested in active agents that eagerly interact with their environment to learn.
 
@@ -32,20 +32,20 @@ See: [DIET](https://doi.org/10.1609/aaai.v40i27.39431) (AAAI 26), [CONGRAD](http
 ### Languages and Modalities
 
 *How do we make AI work for everyone, beyond English text?*  
-<span class="note">Machine translation · Low-resource languages · Speech · Vision</span>
+<span class="note">Machine translation · Low-resource languages · Language documentation · Speech · Paralinguistics · Vision</span>
 
 We extend models to more languages and dialects, and to speech, images and video. In speech, we also leverage paralinguistic information: not only what is said, but how it is said. We work with communities and annotators on language documentation, and on developing resources for under-resourced languages, e.g. the Silk Road languages.
 
-See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), [Persian Llama](https://aclanthology.org/2025.coling-main.594/) (COLING 25), [Conversational SimulMT](https://aclanthology.org/2025.iwslt-1.8/) (IWSLT 25), [NLP for Dialects](https://doi.org/10.1145/3712060) (ACM CSUR 25)
+See: [CoV](https://aclanthology.org/2026.findings-acl.1623/) (ACL 26 Findings), [Persian Llama](https://aclanthology.org/2025.coling-main.594/) (COLING 25), [Conversational SimulMT](https://aclanthology.org/2025.iwslt-1.8/) (IWSLT 25), [NLP for Dialects](https://doi.org/10.1145/3712060) (ACM CSUR 25), [Paralinguistic Awareness](https://arxiv.org/abs/2603.11947) (arXiv 26)
 
 ### Efficient and Lifelong Learning
 
 *How can models do more with less, and keep improving?*  
-<span class="note">Efficient inference · Data selection · Continual learning · Self-improvement</span>
+<span class="note">Efficient inference · Data selection · Continual learning · Memory · Self-improvement</span>
 
-We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. We also work on memory management, from compressing the memory models use during inference to how agents store, consolidate and reuse what they have learned. Self-improvement is an early direction for us.
+We design faster inference algorithms and serving systems, and study how models keep learning without forgetting. We work on memory management, from compressing the memory models use during inference to how agents store, consolidate and reuse what they have learned. We also develop agents that improve themselves over time.
 
-See: [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial)
+See: When Does Memory Become Capability? (ICLR 27), [MiniCache](http://papers.nips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html) (NeurIPS 24), [SCAR](https://aclanthology.org/2025.acl-long.625/) (ACL 25), [Continual Learning of LLMs](https://aclanthology.org/2025.emnlp-tutorials.7/) (EMNLP 25 Tutorial)
 
 See the [publications page](/publications/) for our papers, and the [team page](/team/) for the people behind them.
 
