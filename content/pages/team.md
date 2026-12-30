@@ -8,6 +8,7 @@ hide_heading: true  # the page starts with its own section headings
 | Since | Name | Topic |
 |---|---|---|
 | 2025 | Dr. Linhao Luo (Monash University) | Knowledge Graphs, LLMs, Reasoning |
+| 2024 | Dr. Naim Rastgoo (Monash University) | Trustworthy AI, AI for Science |
 | 2021 | Dr. Tongtong Wu (Monash University) | LLMs, Continual Learning |
 
 ## PhD Students
@@ -100,7 +101,6 @@ hide_heading: true  # the page starts with its own section headings
 
 ## Advice for Postgraduate/PhD Students
 
-- [A guide for prospective PhD students](http://users.monash.edu.au/~aamirc/PhD-guide.php) (by my colleague Muhammad Aamir Cheema)
 - [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html) (Richard Hamming)
 - [Advice to a Beginning Graduate Student](http://www.cs.cmu.edu/~mblum/research/pdf/grad.html) (Manuel Blum)
 - [Advice for Research Students](http://www.cs.jhu.edu/~jason/advice) (Jason Eisner)
