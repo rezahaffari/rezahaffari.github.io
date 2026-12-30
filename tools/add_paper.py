@@ -3,7 +3,8 @@
 
     python tools/add_paper.py --arxiv 2405.11804
     python tools/add_paper.py --bib paper.bib            (use - to paste BibTeX)
-Optional: --code URL --slides URL --video URL --website URL --award "Best Paper Award"
+Optional: --code URL --slides URL --video URL --website URL --data URL --award "Best Paper Award"
+          --topics "First label; Second label"   (see prompts/label-papers.md)
 """
 import argparse, re, sys, urllib.request
 import xml.etree.ElementTree as ET
@@ -14,6 +15,7 @@ import build
 
 BIB = build.ROOT / "content/publications.bib"
 STOP = {"a", "an", "the", "on", "of", "for", "in", "is", "to", "from", "towards", "with", "can"}
+FIELDS = ("code", "data", "slides", "video", "website", "award", "topics")
 
 
 def from_arxiv(ref):
@@ -46,7 +48,7 @@ def main():
     src = p.add_mutually_exclusive_group(required=True)
     src.add_argument("--arxiv")
     src.add_argument("--bib")
-    for k in ("code", "slides", "video", "website", "award"):
+    for k in FIELDS:
         p.add_argument("--" + k)
     a = p.parse_args()
     if a.arxiv:
@@ -57,7 +59,7 @@ def main():
         sys.exit("No BibTeX entry found")
     for e in new:
         e["fields"].pop("abstract", None)
-        for k in ("code", "slides", "video", "website", "award"):
+        for k in FIELDS:
             if getattr(a, k):
                 e["fields"][k] = getattr(a, k)
     _, old = build.load()

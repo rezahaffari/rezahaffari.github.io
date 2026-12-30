@@ -1,0 +1,223 @@
+# Topic labels for papers. A paper lists its labels in publications.bib: topics = {First label; Second label}
+# How to choose labels: prompts/label-papers.md
+#
+# The first five groups are the research areas on the Research page.
+# research_page: true   the label is also shown on the Research page, with the same wording.
+# research_page: false  the label is only for the publications page.
+#
+# Each paper gets one to three labels, most important first. Use a label's name exactly as written here.
+# "about" says when to use a label.
+
+- id: agents
+  name: Agents
+  topics:
+    - name: Multi-agent systems
+      about: "Several LLM agents that work together, and how to organise them."
+      research_page: true
+    - name: Embodied (physical) AI
+      about: "Agents and robots that perceive and act in the physical world, real or simulated."
+      research_page: true
+    - name: Active agents
+      about: "Agents that choose what to look at, ask or try in order to learn or solve a task."
+      research_page: true
+    - name: World models
+      about: "Models that predict what will happen next, including the results of an action."
+      research_page: true
+    - name: Social simulation
+      about: "Simulating people, groups or societies with agents."
+      research_page: true
+    - name: Agent training
+      about: "Training agents for tasks with many steps or with tools."
+      research_page: false
+    - name: Code generation
+      about: "Generating computer code, and coding agents."
+      research_page: true
+
+- id: reasoning
+  name: Reasoning
+  topics:
+    - name: Latent reasoning
+      about: "Reasoning in a model's internal representations and not only in words."
+      research_page: true
+    - name: Inference-time scaling
+      about: "Using more computation at test time to get better answers."
+      research_page: true
+    - name: Reinforcement learning
+      about: "Learning from rewards, for language models or for other agents."
+      research_page: true
+    - name: Knowledge graphs
+      about: "Building, completing or reasoning with structured knowledge."
+      research_page: true
+    - name: Causality
+      about: "Discovering causal relations, or using them in learning and reasoning."
+      research_page: true
+    - name: AI for science
+      about: "Methods for scientific questions, such as molecules, physics or causal discovery from the literature."
+      research_page: true
+    - name: Neuro-symbolic methods
+      about: "Combining neural models with programs, modules or logic."
+      research_page: true
+    - name: Chain-of-thought and planning
+      about: "Step-by-step reasoning and planning."
+      research_page: false
+
+- id: safety
+  name: Safety and Alignment
+  topics:
+    - name: Multimodal safety
+      about: "Safety of models that take speech, audio, images or video. Text-only safety goes under LLM safety."
+      research_page: true
+    - name: LLM safety
+      about: "Jailbreaks, guardrails, unlearning and attacks for text models."
+      research_page: true
+    - name: Privacy
+      about: "Protecting personal information in text, data and models."
+      research_page: true
+    - name: Human intentions and preferences
+      about: "Aligning models with what people intend and prefer, including preference optimisation and rewards learned from people."
+      research_page: true
+    - name: Personalisation
+      about: "Adapting a model to one user's preferences or objectives."
+      research_page: true
+    - name: Culture, norms and values
+      about: "Social and cultural norms, and the differing views of populations."
+      research_page: true
+    - name: Human-AI trust
+      about: "When and how much people and AI systems should trust each other. For future papers."
+      research_page: false
+
+- id: languages
+  name: Languages and Modalities
+  topics:
+    - name: Machine translation
+      about: "Translating text or speech. Add one of the two labels below if it fits."
+      research_page: true
+    - name: Document-level translation
+      about: "Translation that uses the wider document or conversation as context. Use with Machine translation."
+      research_page: false
+    - name: Simultaneous translation
+      about: "Translating before the full input has arrived. Use with Machine translation."
+      research_page: false
+    - name: Low-resource languages
+      about: "Languages or dialects with little data or few tools."
+      research_page: true
+    - name: Language documentation
+      about: "Recording and describing languages together with their communities."
+      research_page: true
+    - name: Speech and audio
+      about: "Spoken language and other audio, as input or output."
+      research_page: true
+    - name: Paralinguistics
+      about: "How something is said, such as tone and emotion, and not only the words."
+      research_page: true
+    - name: Vision
+      about: "Images and video, alone or together with language."
+      research_page: true
+    - name: Visual reasoning
+      about: "Answering questions or solving tasks that need reasoning over what is seen."
+      research_page: true
+
+- id: lifelong
+  name: Efficient and Lifelong Learning
+  topics:
+    - name: Efficient inference
+      about: "Faster or cheaper models, including caching, serving, scheduling and routing."
+      research_page: true
+    - name: Data selection
+      about: "Choosing or weighting existing training data. Choosing what to annotate goes under Active learning."
+      research_page: true
+    - name: Continual learning
+      about: "Learning new tasks or data over time without forgetting."
+      research_page: true
+    - name: Memory
+      about: "Storing, consolidating and recalling experience."
+      research_page: true
+    - name: Self-improvement
+      about: "Models or agents that improve themselves over time."
+      research_page: true
+
+- id: limited-data
+  name: Learning with Limited Data
+  topics:
+    - name: Active learning
+      about: "Choosing which examples people should annotate."
+      research_page: false
+    - name: Semi-supervised learning
+      about: "Learning from labelled and unlabelled data together."
+      research_page: false
+    - name: Domain adaptation
+      about: "Making models work in a new domain or on different data."
+      research_page: false
+    - name: Synthetic data
+      about: "Generating or augmenting training data."
+      research_page: false
+    - name: Few-shot and multitask learning
+      about: "Learning from a few examples, or from several tasks at once."
+      research_page: false
+
+- id: nlp
+  name: Language Understanding and Generation
+  topics:
+    - name: Dialogue
+      about: "Conversations and conversational systems."
+      research_page: false
+    - name: Semantic parsing
+      about: "Turning language into logical forms, programs or graphs."
+      research_page: false
+    - name: Question answering
+      about: "Answering or generating questions, from text, images or knowledge bases."
+      research_page: false
+    - name: Information extraction
+      about: "Finding entities, relations and events in text, speech or images, and understanding documents."
+      research_page: false
+    - name: Language modelling
+      about: "Language models themselves, including the count-based and recurrent ones."
+      research_page: false
+    - name: Text generation
+      about: "Generating, rewriting, simplifying or summarising text."
+      research_page: false
+    - name: Text classification and retrieval
+      about: "Classifying, comparing or searching documents."
+      research_page: false
+    - name: Linguistic analysis
+      about: "Morphology, syntax, semantic roles, cognates and language families."
+      research_page: false
+
+- id: ml
+  name: Machine Learning Methods
+  topics:
+    - name: Model analysis
+      about: "What models know, how they behave and how to test them. Not for every paper that adds a benchmark."
+      research_page: false
+    - name: Graph learning
+      about: "Neural networks and other learning methods on graphs."
+      research_page: false
+    - name: Explainability
+      about: "Explaining the decisions of models to people."
+      research_page: false
+    - name: Neural architecture search
+      about: "Finding network designs automatically."
+      research_page: false
+    - name: Probabilistic models
+      about: "Bayesian, graphical and latent variable models."
+      research_page: false
+    - name: Optimisation and search
+      about: "Optimisation algorithms, search and exact inference."
+      research_page: false
+    - name: Similarity and data mining
+      about: "Similarity measures, clustering, anomaly detection and social networks."
+      research_page: false
+
+- id: applications
+  name: Applications
+  topics:
+    - name: Bioinformatics
+      about: "Genomics, proteins and cancer biology."
+      research_page: false
+    - name: Health
+      about: "Clinical text, medical images and health services."
+      research_page: false
+    - name: Other applications
+      about: "Topics with only a few papers, such as maritime, finance, education, surveys and how to present research."
+      research_page: false
+

@@ -13,7 +13,7 @@ import jinja2, markdown, yaml
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 # Fields used by the website only; they are left out of the BibTeX shown to visitors.
-SITE_FIELDS = {"arxiv", "code", "slides", "video", "website", "award", "data"}
+SITE_FIELDS = {"arxiv", "code", "slides", "video", "website", "award", "data", "topics"}
 VENUE_FIELDS = ("journal", "booktitle", "howpublished", "school", "publisher")
 LINK_FIELDS = {"code": "Code", "data": "Data", "slides": "Slides", "video": "Video", "website": "Website"}
 ACCENTS = {"'": "\u0301", "`": "\u0300", '"': "\u0308", "^": "\u0302", "~": "\u0303",
@@ -92,6 +92,46 @@ def to_bibtex(e):
     return f"@{e['type']}{{{e['key']},\n{body}\n}}"
 
 
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def paper_topics(e):
+    return [t.strip() for t in e["fields"].get("topics", "").split(";") if t.strip()]
+
+
+def load_topics():
+    return yaml.safe_load((ROOT / "content/topics.yml").read_text("utf-8"))
+
+
+def topic_warnings(entries):
+    return [f"{e['key']}: no topic labels yet (see prompts/label-papers.md)" for e in entries if not paper_topics(e)]
+
+
+def check_topics(entries):
+    """Labels must come from topics.yml, and the Research page must show the ones marked for it."""
+    groups, errors = load_topics(), []
+    names = [t["name"] for g in groups for t in g["topics"]]
+    slugs = [g["id"] for g in groups] + [slug(n) for n in names]
+    errors += [f"topics.yml: {s!r} is used twice" for s, n in collections.Counter(slugs).items() if n > 1]
+    for e in entries:
+        mine = paper_topics(e)
+        for t in mine:
+            if t not in names:
+                near = difflib.get_close_matches(t, names, 1)
+                errors.append(f"{e['key']}: {t!r} is not a label in topics.yml" + (f"; did you mean {near[0]!r}?" if near else ""))
+        if len(mine) > 3 or len(set(mine)) < len(mine):
+            errors.append(f"{e['key']}: use one to three different topic labels")
+    text = (ROOT / "content/pages/research.md").read_text("utf-8")
+    shown = dict(re.findall(r'(?s)\{#([\w-]+) \.area\}.*?<div class="tags"[^>]*>(.*?)</div>', text))
+    for g in groups:
+        page = set(re.findall(r"(?m)^- (.+?)\s*$", shown.get(g["id"], "")))
+        want = {t["name"] for t in g["topics"] if t["research_page"]}
+        if page != want:
+            errors.append(f"research.md and topics.yml differ for {g['name']}: {', '.join(sorted(page ^ want))}")
+    return errors
+
+
 def check(entries):
     errors, keys, titles, arxiv = [], set(), {}, {}
     for e in entries:
@@ -121,7 +161,7 @@ def check(entries):
         elif num and num in arxiv:
             errors.append(f"{k}: same arXiv number as {arxiv[num]}; update that entry instead")
         arxiv[num] = k
-    return errors
+    return errors + check_topics(entries)
 
 
 def load():
@@ -140,18 +180,19 @@ def view(e, me):
     links = [(label, f[k]) for k, label in LINK_FIELDS.items() if f.get(k)]
     if f.get("arxiv") and "arxiv.org" not in (url or ""):
         links.insert(0, ("arXiv", "https://arxiv.org/abs/" + f["arxiv"]))
-    words = " ".join([title, venue, f["year"], *(n["name"] for n in names)])
+    topics = paper_topics(e)
+    words = " ".join([title, venue, f["year"], *(n["name"] for n in names), *topics])
     return {"key": e["key"], "title": title, "url": url, "authors": names, "venue": venue, "year": int(f["year"]),
             "award": plain(f.get("award", "")), "note": plain(f.get("note", "")),
             "tags": " ".join(k for k in ("award", "code", "data") if f.get(k)), "bibtex": to_bibtex(e),
-            "links": links, "search": words.lower(),
+            "topics": [(t, slug(t)) for t in topics], "links": links, "search": words.lower(),
             "preprint": e["type"] in ("misc", "unpublished") or "arxiv" in venue.lower()}
 
 
 def build():
     site, entries = load()
     if errors := check(entries):
-        sys.exit("Please fix content/publications.bib:\n  - " + "\n  - ".join(errors))
+        sys.exit("Please fix the content first:\n  - " + "\n  - ".join(errors))
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(ROOT / "templates"), autoescape=True,
                              trim_blocks=True, lstrip_blocks=True)
     pubs = [view(e, site["highlight_author"]) for e in entries]
@@ -160,6 +201,12 @@ def build():
     for p in sorted(pubs, key=lambda p: (-p["year"], p["preprint"])):
         years.setdefault(p["year"], []).append(p)
     sections = list(years.items())
+    groups = load_topics()
+    used = {t for p in pubs for t, _ in p["topics"]}
+    areas = [g for g in groups if any(t["research_page"] for t in g["topics"])]
+    area_of = {t["name"]: g["id"] for g in areas for t in g["topics"]}
+    for p in pubs:
+        p["topic_ids"] = " ".join([s for _, s in p["topics"]] + sorted({area_of[t] for t, _ in p["topics"] if t in area_of}))
 
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "static", OUT / "static")
@@ -168,9 +215,13 @@ def build():
         page, home = yaml.safe_load(front), src.stem == "index"
         root = "./" if home else "../"
         body = body.replace("](/", "](" + root).replace('src="/', f'src="{root}')
+        content = markdown.markdown(body, extensions=["extra", "sane_lists"])
+        # On the Research page, a label opens the papers that have it.
+        content = re.sub(r'(?s)<div class="tags">.*?</div>', lambda d: re.sub(r"<li>(.+?)</li>", lambda m: (
+            f'<li><a href="{root}publications/?topic={slug(html.unescape(m[1]))}">{m[1]}</a></li>'
+            if html.unescape(m[1]) in used else m[0]), d[0]), content)
         ctx = dict(site=site, page=page, slug="" if home else src.stem, root=root,
-                   content=markdown.markdown(body, extensions=["extra", "sane_lists"]),
-                   sections=sections)
+                   content=content, sections=sections, areas=areas)
         dest = OUT / ("index.html" if home else f"{src.stem}/index.html")
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(env.get_template(page.get("template", "page") + ".html").render(ctx), "utf-8")
@@ -180,7 +231,7 @@ def build():
         dest.write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
                         f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}">'
                         f'<p>This page has moved <a href="{target}">here</a>.</p>\n', "utf-8")
-    print(f"Built {len(pubs)} publications into {OUT.name}/")
+    print(f"Built {len(pubs)} publications into {OUT.name}/", *topic_warnings(entries), sep="\n  - ")
 
 
 if __name__ == "__main__":
@@ -188,7 +239,7 @@ if __name__ == "__main__":
         if "--check" in sys.argv:
             _, entries = load()
             errors = check(entries)
-            sys.exit("\n".join(errors) if errors else print(f"OK: {len(entries)} publications"))
+            sys.exit("\n".join(errors) if errors else print(f"OK: {len(entries)} publications", *topic_warnings(entries), sep="\n  - "))
         build()
     except BibError as e:
         sys.exit(f"Please fix content/publications.bib: {e}")

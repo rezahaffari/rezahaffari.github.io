@@ -5,6 +5,7 @@ Edit files in `content/` only, unless asked to change the design.
 | To change | Edit |
 |---|---|
 | Publications | `content/publications.bib` |
+| Topic labels | `content/topics.yml` (the list), `topics` in `publications.bib` (each paper) |
 | Datasets | `content/pages/datasets.md` |
 | Page text | `content/pages/*.md` |
 | Menu, old-address redirects | `content/site.yml` |
@@ -18,8 +19,9 @@ Edit files in `content/` only, unless asked to change the design.
    - `python tools/add_paper.py --arxiv 2405.11804`
    - `python tools/add_paper.py --bib paper.bib --code https://github.com/...`
    - or paste the entry at the top of `content/publications.bib`.
-4. Run `python build.py`. It stops if something is missing or a paper looks like a duplicate.
-5. Show Reza the new entry before pushing to `master`. Pushing publishes the site.
+4. Label it: follow `prompts/label-papers.md`, using only the labels in `content/topics.yml`.
+5. Run `python build.py`. It stops if something is missing or a paper looks like a duplicate.
+6. Show Reza the new entry before pushing to `master`. Pushing publishes the site.
 
 ## arXiv papers
 
@@ -31,7 +33,7 @@ One paper, one entry.
 
 When asked to "check for new papers", compare DBLP (https://dblp.org/pid/57/5129.html) and arXiv with the file, including whether any listed preprint has now been published. Show the list first.
 
-Site-only fields, not shown in the BibTeX popup: `arxiv`, `code`, `data`, `slides`, `video`, `website`, `award`.
+Site-only fields, not shown in the BibTeX popup: `arxiv`, `code`, `data`, `slides`, `video`, `website`, `award`, `topics`.
 
 ## Privacy
 

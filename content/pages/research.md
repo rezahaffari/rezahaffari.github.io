@@ -25,6 +25,7 @@ See the [publications page](/publications/) for our papers, and the [team page](
 - Active agents
 - World models
 - Social simulation
+- Code generation
 
 </div>
 
@@ -59,6 +60,7 @@ Selected papers
 - Knowledge graphs
 - Causality
 - AI for science
+- Neuro-symbolic methods
 
 </div>
 
@@ -89,8 +91,9 @@ Selected papers
 <div class="tags" markdown="1">
 
 - Multimodal safety
+- LLM safety
 - Privacy
-- Human intentions
+- Human intentions and preferences
 - Personalisation
 - Culture, norms and values
 
@@ -137,9 +140,10 @@ On socio-cultural alignment
 - Machine translation
 - Low-resource languages
 - Language documentation
-- Speech
+- Speech and audio
 - Paralinguistics
 - Vision
+- Visual reasoning
 
 </div>
 
