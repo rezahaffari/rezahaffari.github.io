@@ -75,10 +75,11 @@ Department of Data Science and AI, Faculty of Information Technology
 - Australia's Top Researcher in Computational Linguistics, The Australian's Research Magazine (2024)
 - Best Student Paper Award, KDD (2023)
 - Honourable Mention, Best Long Paper Award, EACL (2021)
-- Best Paper Award, Australasian Language Technology Association Workshop (2018 and 2020)
+- Best Paper Award, Australasian Language Technology Association Workshop (2020)
 - Future Fellowship, Australian Research Council (2019)
 - Dean's Award for Excellence in Research, Monash University (2019)
-- Best (Student) Paper Award, Australasian Language Technology Association Workshop (2016)
+- Best Paper Award, Australasian Language Technology Association Workshop (2018)
+- Best Paper Award, Australasian Language Technology Association Workshop (2016)
 - Dean's Award for Excellence in Research by an Early Career Researcher, Monash University; A$10K (2012)
 
 ## Professional Service
