@@ -13,6 +13,8 @@ hide_heading: true  # the page starts with its own section headings
 
 ## Units
 
+I led the development of two units at Monash: Machine Learning (FIT5201), on the foundations of the field, and Natural Language Processing (FIT5217), and created much of the teaching material and assessments. I also heavily redeveloped Algorithms and Data Structures (FIT2004) and the introductory AI unit, Intelligent Systems (FIT3080). Beyond individual units, I co-established the Graduate Diploma of Data Science and was its director from 2016 to 2019, leading the design of its curriculum and its online delivery. I was also involved in establishing the Master of Data Science.
+
 - **Machine Learning**, formerly Data Analysis Algorithms (FIT5201): S2 2016, S1 2017, S2 2017, S1 2018, S1 2019, S1 2025, S2 2025, S2 2026
 - **Natural Language Processing** (FIT5217), as Chief Examiner: S2 2020
 - **Algorithms and Data Structures** (FIT2004): S2 2011, S1 2012, S2 2013, S1 2014, S1 2019
