@@ -6,6 +6,7 @@ Edit files in `content/` only, unless asked to change the design.
 |---|---|
 | Publications | `content/publications.bib` |
 | Topic labels | `content/topics.yml` (the list), `topics` in `publications.bib` (each paper) |
+| Team members, alumni | `content/team.yml` |
 | Datasets | `content/pages/datasets.md` |
 | Page text | `content/pages/*.md` |
 | Menu, old-address redirects | `content/site.yml` |

@@ -1,0 +1,442 @@
+# The people on the Team page. The text around them is in content/pages/team.md.
+#
+# Current members
+#   topics:   shown as written. A topic links to the matching papers if it is a label in topics.yml,
+#             or if topic_links below gives it one. Otherwise it is plain text.
+#   note:     optional, shown under the name.
+#   papers:   optional, the name used on papers, if it differs. The number of papers is counted from publications.bib.
+#   website:  optional, https://... Ask the person first.
+#   photo:    optional, a file in static/images/team/. Ask the person first. Without one, initials are shown.
+#
+# Alumni, newest first
+#   next:     their next position after the group, as shown in the table.
+#   place:    optional, a short name for the summary above the table, with group: university or industry.
+#             For someone with two rows, put it on one row only.
+
+# A topic and the label or research area in topics.yml that it links to.
+topic_links:
+  Socio-Cultural Safety and Alignment: Safety and Alignment
+  Continual Learning and Self-Improvement: Continual learning
+  Neuro-Symbolic and Coding Agents: Neuro-symbolic methods
+  Agent Memory: Memory
+  Self-Improving Agents: Self-improvement
+  LLM Reasoning: Reasoning
+  Agentic Systems: Agents
+  Safety of Multimodal Foundation Models: Multimodal safety
+  Model Personalisation: Personalisation
+  Safety and Alignment of LLMs: Safety and Alignment
+  Efficient LLMs: Efficient inference
+  Neuro-Symbolic AI: Neuro-symbolic methods
+  Reasoning in Foundation Models: Reasoning
+  Safety and Alignment of Foundation Models: Safety and Alignment
+
+current:
+  - group: Postdoctoral Fellows
+    people:
+      - name: "Dr. Minghan Wang"
+        since: 2025
+        topics: ["Socio-Cultural Safety and Alignment", "Federated Learning", "Effective Pretraining and Post-Training of Foundation Models"]
+      - name: "Dr. Linhao Luo"
+        since: 2024
+        topics: ["Knowledge Graphs", "LLMs", "Reasoning"]
+      - name: "Dr. Naim Rastgoo"
+        since: 2024
+        topics: ["Human-AI Collaboration and Trust", "AI for Science", "Translational AI"]
+      - name: "Dr. Tongtong Wu"
+        since: 2021
+        topics: ["Continual Learning and Self-Improvement", "Neuro-Symbolic and Coding Agents", "Multi-Agent Systems"]
+  - group: PhD Students
+    people:
+      - name: "Zihao Chen"
+        since: 2026
+        topics: ["Multimodal Agents", "Safety and Alignment"]
+      - name: "Rihui Jin"
+        since: 2026
+        note: "Monash Suzhou, joint PhD"
+        topics: ["Table Reasoning", "Document Understanding"]
+      - name: "Qile Wan"
+        since: 2026
+        topics: ["AI for Science"]
+      - name: "Shenyu Zhang"
+        since: 2026
+        note: "Monash Suzhou, joint PhD"
+        topics: ["Agent Memory", "Self-Improving Agents"]
+      - name: "Jiangnan Li"
+        since: 2025
+        topics: ["Reinforcement Learning", "LLM Post-Training"]
+      - name: "Junnan Liu"
+        since: 2025
+        topics: ["LLM Reasoning", "Agentic Systems"]
+      - name: "Hoang Ngo"
+        since: 2025
+        topics: ["Safety of Multimodal Foundation Models"]
+      - name: "Yaling Shen"
+        since: 2025
+        topics: ["Model Personalisation"]
+      - name: "Pinaki Das"
+        since: 2024
+        note: "IITB-Monash"
+        topics: ["Machine Translation"]
+      - name: "Viet Thanh Pham"
+        since: 2024
+        topics: ["Safety and Alignment of LLMs"]
+      - name: "Akide Liu"
+        since: 2024
+        topics: ["Efficient LLMs", "Multimodal Foundation Models"]
+      - name: "Mona Golestan Far"
+        since: 2024
+        topics: ["Neuro-Symbolic AI", "Knowledge Graphs", "Reasoning in Foundation Models"]
+      - name: "Hao Yang"
+        since: 2023
+        topics: ["Safety and Alignment of Foundation Models"]
+      - name: "Farshad Noravesh"
+        since: 2023
+        topics: ["Biomedical Text Processing"]
+      - name: "Dongwon (Kelvin) Ryu"
+        since: 2021
+        papers: Dongwon Ryu
+        topics: ["Text-based Interactive Games"]
+
+alumni:
+  - years: "2023–2026"
+    name: "Minghan Wang (PhD, Monash University)"
+    topic: "Speech-text Foundation Models"
+    next: "Research Fellow, Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2023–2026"
+    name: "Tien Manh Luong (PhD, Monash University)"
+    topic: "Speech-text Foundation Models"
+  - years: "2023–2026"
+    name: "Shuo Huang (PhD, Monash University)"
+    topic: "Privacy Preservation in AI Systems: On-Device Personalization and Privacy-Aware Text Rewriting"
+  - years: "2021–2026"
+    name: "Haolan Zhan (PhD, Monash University)"
+    topic: "Advancing Dialogue Systems in Low-Resource Conditions: A Synthetic Data Generation Approach"
+    next: "Postdoctoral Research Fellow, University of Melbourne"
+    group: university
+    place: "University of Melbourne"
+  - years: "2021–2026"
+    name: "Shilin Qu (PhD, Monash University)"
+    topic: "Scalable Hypergraph Learning: Message Passing, Prediction, and Construction"
+  - years: "2020–2026"
+    name: "Tao Feng (PhD, Monash University)"
+    topic: "Developing Open-Domain Dialogue Systems with Causal Insights"
+  - years: "2022–2025"
+    name: "Linhao Luo (PhD, Monash University)"
+    topic: "Learning and Reasoning on Knowledge Graphs: From Graph Neural Networks to Large Language Models"
+    next: "Research Fellow, Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2021–2025"
+    name: "Minghao Wu (PhD, Monash University)"
+    topic: "Document-Level Machine Translation"
+    next: "Postdoctoral Fellow, University of North Carolina"
+    group: university
+    place: "University of North Carolina"
+  - years: "2021–2025"
+    name: "Jinming Zhao (PhD, Monash University)"
+    topic: "Advancing Data-Constrained Spoken Language Translation"
+    next: "Senior Applied Scientist, Amazon"
+    group: industry
+    place: "Amazon"
+  - years: "2021–2025"
+    name: "Chuang Lin (PhD, Monash University)"
+    topic: "Advancing Object Detection in the Wild"
+  - years: "2021–2024"
+    name: "Dr. Devin Hua (Research Fellow, Monash University)"
+    topic: "Agents, Few-Shot and In-Context Learning, LLMs"
+    next: "Senior Research Associate, UNSW"
+    group: university
+    place: "UNSW"
+  - years: "2022–2024"
+    name: "Trang Vu (Research Fellow, Monash University)"
+    topic: "Contextual Machine Translation"
+    next: "Lecturer, Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2023–2024"
+    name: "Dr. Zhuang Li (Research Fellow, Monash University)"
+    topic: "Socio-Cultural NLP, Semantic Parsing, LLMs"
+    next: "Lecturer, RMIT University"
+    group: university
+    place: "RMIT University"
+  - years: "2020–2024"
+    name: "Xiaoyu Guo (PhD, Monash University)"
+    topic: "Question Answering, Reasoning, LLMs"
+    next: "Research Fellow, University of Adelaide"
+    group: university
+    place: "University of Adelaide"
+  - years: "2020–2024"
+    name: "Fatemeh Shiri (Research Fellow, Monash University)"
+    topic: "Knowledge Graphs, LLMs, Multimodal Foundation Models"
+    next: "Senior Applied Scientist, OpenStream AI"
+    group: industry
+    place: "OpenStream AI"
+  - years: "2020–2024"
+    name: "Farhad Moghimifar (Research Fellow, Monash University)"
+    topic: "Agents, RAG, Multimodal Foundation Models"
+    next: "Senior Applied Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2022–2023"
+    name: "Tao He (Research Fellow, Monash University)"
+    topic: "Socio-Cultural Norm Recognition"
+  - years: "2022–2023"
+    name: "Yufei Wang (Research Fellow, Monash University)"
+    topic: "Assistive Dialogue Systems, Stylistic Natural Language Generation"
+  - years: "2022–2023"
+    name: "Shreya Ghosh (Research Fellow, Monash University)"
+    topic: "Multi-Cultural Emotion Recognition"
+  - years: "2020–2023"
+    name: "Samitha Herath (Research Fellow, Monash University)"
+    topic: "Learning with Less Labels"
+    next: "Senior Machine Learning Specialist, Additive Assurance"
+    group: industry
+    place: "Additive Assurance"
+  - years: "2021–2022"
+    name: "Christian Simon (Research Fellow, Monash University)"
+    topic: "Learning with Less Labels"
+    next: "Research Scientist, Sony"
+    group: industry
+    place: "Sony"
+  - years: "2019–2023"
+    name: "Trang Vu (PhD, Monash University)"
+    topic: "Learning in Low-Resource Conditions"
+    next: "Lecturer, Monash University"
+  - years: "2019–2023"
+    name: "Islam Nassar (PhD, Monash University)"
+    topic: "Vision-Language Models and Learning in Low-Resource Conditions"
+    next: "Principal Applied Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2019–2023"
+    name: "Zhuang Li (PhD, Monash University)"
+    topic: "Semantic Parsing in Limited Resource Conditions"
+    next: "Lecturer, RMIT University"
+  - years: "2021–2023"
+    name: "Sameen Maruf (Research Fellow, Monash University)"
+    topic: "Explainable AI"
+    next: "Senior AI Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2018–2022"
+    name: "Snow Situ (PhD, Monash University)"
+    topic: "Explainable AI"
+    next: "Senior AI Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2018–2022"
+    name: "Xuanli He (PhD, Monash University)"
+    topic: "Context-aware Natural Language Understanding and Generation"
+    next: "Research Fellow, UCL"
+    group: university
+    place: "UCL"
+  - years: "2021–2022"
+    name: "Ramya Thatikonda (MSc, Monash University)"
+  - years: "2021–2022"
+    name: "Jirarote Jirasirikul (MSc, Monash University)"
+  - years: "2021–2022"
+    name: "Jiayi Chen (MSc, Monash University)"
+  - years: "2017–2021"
+    name: "Najam Zaidi (PhD, Monash University)"
+    topic: "Studies on Text Generation in Neural Sequence Models"
+    next: "Senior AI Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2017–2021"
+    name: "Narjes Askarian (PhD, Monash University)"
+    topic: "Low Data Visual Question Answering"
+    next: "NLP Scientist, SEEK"
+    group: industry
+    place: "SEEK"
+  - years: "2020–2021"
+    name: "Dr. Miao Zhang (Research Fellow, Monash University)"
+    topic: "Neural Architecture Search"
+    next: "Assistant Prof, Harbin Institute of Technology (Shenzhen)"
+    group: university
+    place: "Harbin Institute of Technology (Shenzhen)"
+  - years: "2018–2021"
+    name: "Dr. Philip Arthur (Research Fellow, Monash University)"
+    next: "Principal Applied Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2016–2021"
+    name: "Diptesh Kanojia (IITB-Monash)"
+    next: "Lecturer at University of Surrey (UK)"
+    group: university
+    place: "University of Surrey"
+  - years: "2018–2021"
+    name: "Fahimeh Saleh (Monash University)"
+    topic: "Machine Translation"
+    next: "Senior Applied Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2015–2020"
+    name: "Poorya Zaremoodi (PhD, Monash University)"
+    topic: "Neural Machine Translation for Bilingually Low-Resource Scenarios"
+    next: "Senior Manager, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2019–2020"
+    name: "Jinming Zhao (MSc, Monash University)"
+    topic: "Unsupervised Multi-Document Summarisation"
+    next: "PhD student, Monash University"
+  - years: "2019–2020"
+    name: "Dongwon (Kelvin) Ryu (MSc, Monash University)"
+    next: "PhD student, Monash University"
+  - years: "2019–2020"
+    name: "Kay Wong (Honours, Monash University)"
+    topic: "Context-Dependent Neural Machine Translation"
+  - years: "2015–2019"
+    name: "Sameen Maruf (Monash University)"
+    topic: "Document-wide Neural Machine Translation"
+    next: "Research Associate at Monash University"
+  - years: "2015–2019"
+    name: "Ming Liu (Monash University)"
+    topic: "Weak Supervision and Active Learning for Natural Language Processing"
+    next: "Lecturer, Deakin University"
+    group: university
+    place: "Deakin University"
+  - years: "2017–2019"
+    name: "Dr. Daniel Beck (Postdoctoral Fellow, Melbourne/Monash University)"
+    next: "Senior Lecturer, RMIT"
+    group: university
+    place: "RMIT University"
+  - years: "2015–2018"
+    name: "Quan Tran (Monash University)"
+    topic: "Sequence Modelling with Recurrent Neural Networks"
+    next: "Research Scientist, Adobe Research (USA)"
+    group: industry
+    place: "Adobe Research"
+  - years: "2015–2018"
+    name: "Cong Duy Vu Hoang (Melbourne University)"
+    topic: "On the Use of Prior and External Knowledge in Neural Sequence Models"
+    next: "Principal Applied Scientist, Oracle Labs"
+    group: industry
+    place: "Oracle Labs"
+  - years: "2014–2018"
+    name: "Bo Chen (Monash University)"
+    topic: "Learning Similarity Measures"
+    next: "Research Associate at The University of Adelaide"
+    group: university
+    place: "University of Adelaide"
+  - years: "2013–2018"
+    name: "Mohammad Shamsur Rahman (PhD, Monash University)"
+    topic: "Analysing Tumour Heterogeneity With Advanced Statistical Models"
+  - years: "2018"
+    name: "Jiangning Song (PhD, Monash University)"
+    topic: "Predicting functional sites in proteins using intelligent machine learning and data mining"
+    next: "Associate Professor, Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2017–2018"
+    name: "Omar Al Zeidi (MSc, Monash University)"
+    topic: "Deep Neural Networks for Non-Intrusive Load Monitoring"
+  - years: "2017–2018"
+    name: "Islam Nassar (MSc, Monash University)"
+    topic: "Automatic Text Simplification of Medical Reports"
+    next: "PhD student, Monash University"
+  - years: "2017–2018"
+    name: "Faik Aydin (MSc, Monash University)"
+    topic: "Medical Multi-Model Classifiers Under Low Data Strain"
+  - years: "2017–2018"
+    name: "Paulo Antunes Ventura Filho (Monash University)"
+    topic: "Benchmarking Domain Adaptation from weak feedback techniques in Machine Translation"
+  - years: "2017–2018"
+    name: "Trang Vu (MSc, Monash University)"
+    topic: "Automatic Post-Editing of Machine Translation: A Neural Programmer-Interpreter Approach"
+    next: "PhD student, Monash University"
+  - years: "2017–2018"
+    name: "Chenyang Wang (Honours, Monash University)"
+    topic: "Deep Learning for Reading Comprehension"
+  - years: "2013–2017"
+    name: "Ehsan Shareghi (Monash University)"
+    topic: "Scalable Non-Markovian Sequential Modelling for Natural Language Processing"
+    next: "Research Associate at University of Cambridge"
+    group: university
+    place: "University of Cambridge"
+  - years: "2013–2017"
+    name: "Sunil Aryal (Monash University)"
+    topic: "A data-dependent dissimilarity measure: An effective alternative to distance measures"
+    next: "Lecturer at the Federation University"
+    group: university
+    place: "Federation University"
+  - years: "2017"
+    name: "Dr. Hadi Akbarzadeh (Postdoctoral Fellow)"
+    topic: "Time Series Analysis, Sequence Mining, Health Records"
+    next: "Senior Data Scientist in Institute for Safety, Compensation and Recovery Research (ISCRR)"
+    group: industry
+    place: "ISCRR"
+  - years: "2016–2017"
+    name: "Dr. Christoph Bergmeir (Monash University)"
+    topic: "Time Series Analysis, Sequence Mining, Health Records"
+    next: "Lecturer and ARC DECRA Fellow, Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2016–2017"
+    name: "Parya Razmdide (Visiting PhD student)"
+    topic: "Active Learning for Rule-based Machine Translation"
+    next: "Assistant Professor, Shiraz University"
+    group: university
+    place: "Shiraz University"
+  - years: "2016–2017"
+    name: "Benyamin Ahmadniaye (Visiting PhD student)"
+    topic: "Machine Translation for Low-Resource Language-Pairs"
+    next: "Faculty Member, University of Birmingham"
+    group: university
+    place: "University of Birmingham"
+  - years: "2014–2015"
+    name: "Zahraa Abdallah (Postdoctoral Fellow)"
+    topic: "Named Entity Recognition, Sentiment Analysis"
+    next: "Postdoctoral Fellow at Monash University"
+    group: university
+    place: "Monash University"
+  - years: "2011–2015"
+    name: "Ajay Nagesh (PhD student in IITB-Monash)"
+    topic: "Exploring Relational Features and Learning under Distant Supervision for Information Extraction Tasks"
+    next: "Postdoctoral Fellow at University of Massachusetts - Amherst"
+    group: university
+    place: "University of Massachusetts Amherst"
+  - years: "2014–2015"
+    name: "Nhat Linh Chu (Honours)"
+    topic: "Metric Learning for Software Defect Prediction"
+  - years: "2014–2015"
+    name: "Andisheh Partovi (Honours)"
+    topic: "Bayesian Changepoint Detection in Textual Data Streams"
+    next: "Research Assistant at Monash"
+    group: university
+    place: "Monash University"
+  - years: "2014"
+    name: "Dean J. Rodhouse (Honours)"
+    topic: "Energy Disaggregation with Aggregate Home Energy Signals"
+  - years: "2013–2014"
+    name: "Zhaoxiang Cai (Honours)"
+    topic: "A Statistical Model to Explore Clonal Heterogeneity in Cancer"
+    next: "MSc program at UPenn"
+    group: university
+    place: "UPenn"
+  - years: "2013–2014"
+    name: "Milena Mitic (Undergrad)"
+    next: "Software Engineer at Google"
+    group: industry
+    place: "Google"
+  - years: "2008–2013"
+    name: "Baskaran Sankaran (PhD Student in Simon Fraser University)"
+    topic: "Improvements in Hierarchical Phrase-based Statistical Machine Translation"
+    next: "IBM Watson Research Center"
+    group: industry
+    place: "IBM Watson Research Center"
+  - years: "2010–2012"
+    name: "Marzieh Razavi (MSc Student in Simon Fraser University)"
+    topic: "Ensembles of diverse clustering-based discriminative dependency parsers"
+    next: "PhD student at EPFL"
+    group: university
+    place: "EPFL"
+  - years: "2012"
+    name: "Balamurali A.R. (PhD student in IITB-Monash), Visiting Student"
+    next: "Samsung Research Lab"
+    group: industry
+    place: "Samsung Research Lab"
+  - years: "2012"
+    name: "Max Craigie (Honours)"

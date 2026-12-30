@@ -1,0 +1,41 @@
+{% for g in team.current %}
+<h2>{{ g.group }}</h2>
+<div class="people{{ " two" if g.people | length in (2, 4) }}">
+{% for p in g.people %}
+<div class="person">
+{% if p.photo %}<img class="avatar" src="{{ root }}static/images/team/{{ p.photo }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+
+<div>
+<h3>{{ p.name }}</h3>
+<p class="note">Since {{ p.since }}{% if p.note %} · {{ p.note }}{% endif %}</p>
+<p class="topics">{% for text, id in p.topic_ids %}{% if id %}<a href="{{ root }}publications/?topic={{ id }}">{{ text }}</a>{% else %}<span>{{ text }}</span>{% endif %}{% endfor %}</p>
+{% if p.count or p.website %}
+<p class="more">{% if p.count %}<a href="{{ root }}publications/?author={{ p.author | urlencode }}">{{ p.count }} paper{{ "s" if p.count > 1 }}</a>{% endif %}{% if p.count and p.website %} · {% endif %}{% if p.website %}<a href="{{ p.website }}">Website</a>{% endif %}</p>
+{% endif %}
+</div>
+</div>
+{% endfor %}
+</div>
+{% endfor %}
+<h2>Alumni</h2>
+<h3 class="next">Where our alumni went next</h3>
+<div class="nextgrid">
+{% for title, places in places %}
+<div><p>{{ title }}</p>
+<ul>{% for place, n in places %}<li>{{ place }}{% if n > 1 %} <strong>{{ n }}</strong>{% endif %}</li>{% endfor %}</ul></div>
+{% endfor %}
+</div>
+{% macro table(rows) %}
+<table>
+<thead><tr><th>Years</th><th>Name</th><th>Topic</th><th>Next position</th></tr></thead>
+<tbody>
+{% for a in rows %}
+<tr><td>{{ a.years }}</td><td>{{ a.name }}</td><td>{{ a.topic }}</td><td>{{ a.next }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endmacro %}
+{{ table(recent) }}
+<details class="earlier"><summary>Show earlier alumni ({{ earlier | length }})</summary>
+{{ table(earlier) }}
+</details>
