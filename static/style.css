@@ -48,6 +48,27 @@ img.photo { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 6p
     linear-gradient(transparent, rgba(0, 0, 0, .18)) bottom / 100% 14px no-repeat scroll, var(--soft); }
 .news ul { margin: 0; }
 @media print { .news { max-height: none; } }
+/* Research page */
+.areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 0 0 12px; }
+.areas a { display: block; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; color: var(--text); font-size: 14.5px; line-height: 1.45; transition: border-color .2s, background .2s; }
+.areas a:hover { border-color: var(--accent); background: var(--tint); text-decoration: none; }
+.areas strong { display: block; color: var(--accent); font-size: 16px; margin: 6px 0 2px; }
+.icon { display: inline-block; width: 24px; height: 24px; background: var(--accent); vertical-align: -5px; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.icon-agents { --i: url("images/agents.svg"); }
+.icon-reasoning { --i: url("images/reasoning.svg"); }
+.icon-safety { --i: url("images/safety.svg"); }
+.icon-languages { --i: url("images/languages.svg"); }
+.icon-lifelong { --i: url("images/lifelong.svg"); }
+.icon-join { --i: url("images/join.svg"); }
+main h3.area { font-size: 21px; margin: 34px 0 6px; padding-top: 24px; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
+.question { font-size: 17px; color: var(--muted); }
+main .question { margin-bottom: 10px; }
+.tags ul, .papers ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 0; margin: 0 0 16px; }
+.tags li, .papers li { margin: 0; }
+.tags li { background: var(--tint); border-radius: 12px; padding: 2px 11px; font-size: 13.5px; }
+.papers p { margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+.papers li { border: 1px solid var(--line); border-radius: 4px; padding: 3px 10px; font-size: 14.5px; }
+.papers .note { font-size: 12.5px; white-space: nowrap; }
 table { border-collapse: collapse; width: 100%; }
 th { text-align: left; }
 td, th { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
