@@ -3,21 +3,36 @@
   var papers = [].slice.call(document.querySelectorAll(".pubs > li"));
   var sections = [].slice.call(document.querySelectorAll(".year"));
 
+  var tag = "", buttons = [].slice.call(document.querySelectorAll("#filters button"));
+  var featured = document.getElementById("featured");
+
   function show() {
     var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
     papers.forEach(function (li) {
-      li.hidden = !words.every(function (w) { return li.dataset.search.indexOf(w) >= 0; });
+      li.hidden = (tag && li.dataset.tags.split(" ").indexOf(tag) < 0) ||
+        !words.every(function (w) { return li.dataset.search.indexOf(w) >= 0; });
       if (!li.hidden) n++;
     });
-    sections.forEach(function (s) {
-      s.hidden = !s.querySelector("li:not([hidden])");
-      document.querySelector('.years a[href="#' + s.id + '"]').hidden = s.hidden;
+    var counts = sections.map(function (s) { return s.querySelectorAll(".pubs > li:not([hidden])").length; });
+    var most = Math.max.apply(null, counts) || 1;
+    sections.forEach(function (s, i) {
+      var link = document.querySelector('.years a[href="#' + s.id + '"]');
+      s.hidden = !counts[i];
+      link.classList.toggle("none", !counts[i]);
+      link.title = counts[i] + (counts[i] === 1 ? " paper" : " papers") + " in " + s.id.slice(1);
+      link.querySelector(".n").textContent = counts[i];
+      link.querySelector(".bar").style.height = Math.round(counts[i] * 70 / most) + "px";
     });
-    count.textContent = words.length ? n + (n === 1 ? " paper" : " papers") : "";
+    featured.hidden = !!(words.length || tag);
+    count.textContent = words.length || tag ? n + (n === 1 ? " paper" : " papers") : "";
   }
   document.addEventListener("click", function (e) {
     var b = e.target;
-    if (b.matches(".bib")) {
+    if (b.matches("#filters button")) {
+      tag = b.dataset.tag;
+      buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      show();
+    } else if (b.matches(".bib")) {
       var box = b.closest("li").querySelector(".bibtex");
       box.hidden = !box.hidden;
       b.setAttribute("aria-expanded", String(!box.hidden));

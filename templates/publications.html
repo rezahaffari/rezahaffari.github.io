@@ -1,13 +1,29 @@
 {% extends "page.html" %}
 {% block extra %}
 <p>Also see <a href="{{ site.scholar }}">Google Scholar</a> for the most up-to-date list.</p>
+<div id="featured">
+<h2>Highlights</h2>
+<div class="areas">
+{% for p in featured %}
+<a href="{{ p.url }}"><span class="note">{{ p.short }}{% if p.award %} · {{ p.award }}{% endif %}</span><strong>{{ p.title }}</strong><span>{{ p.featured }}</span></a>
+{% endfor %}
+</div>
+</div>
+<h2>All papers</h2>
+{% set most = sections | map(attribute=1) | map("length") | max %}
 <div class="years" role="navigation" aria-label="Publications by year">
 {% for year, papers in sections %}
-<a href="#y{{ year }}">{{ year }}</a>
+<a href="#y{{ year }}" title="{{ papers | length }} paper{{ "s" if papers | length > 1 }} in {{ year }}"><span class="n">{{ papers | length }}</span><span class="bar" style="height: {{ (papers | length * 70 / most) | round | int }}px"></span><span>{{ year }}</span></a>
 {% endfor %}
 </div>
 <div id="tools" hidden>
 <input id="q" type="search" placeholder="Search title, author, venue or year" aria-label="Search publications">
+<div id="filters" role="group" aria-label="Filter papers">
+<button type="button" data-tag="" aria-pressed="true">All</button>
+<button type="button" data-tag="award" aria-pressed="false">Awards</button>
+<button type="button" data-tag="code" aria-pressed="false">With code</button>
+<button type="button" data-tag="data" aria-pressed="false">With data</button>
+</div>
 <p id="count" role="status"></p>
 </div>
 {% for year, papers in sections %}
@@ -15,11 +31,11 @@
 <h2>{{ year }}</h2>
 <ol class="pubs">
 {% for p in papers %}
-<li id="{{ p.key }}" value="{{ loop.index }}" data-search="{{ p.search }}">
+<li id="{{ p.key }}" value="{{ loop.index }}" data-search="{{ p.search }}" data-tags="{{ p.tags }}">
 <div>{% for a in p.authors %}{% if a.me %}<u>{{ a.name }}</u>{% else %}{{ a.name }}{% endif %}{{ ", " if not loop.last }}{% endfor %}.</div>
 <div>{% if p.url %}<a class="title" href="{{ p.url }}">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}
  <span class="nowrap">(<button type="button" class="bib" aria-expanded="false">BibTeX</button></span>{% for label, url in p.links %}, <a href="{{ url }}">{{ label }}</a>{% endfor %})</div>
-<div>{{ p.venue }}. {{ p.year }}.{% if p.award %} <strong>{{ p.award }}.</strong>{% endif %}</div>
+<div>{{ p.venue }}. {{ p.year }}.{% if p.award %} <span class="award">{{ p.award }}</span>{% endif %}</div>
 {% if p.note %}
 <div class="note">{{ p.note }}</div>
 {% endif %}

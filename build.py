@@ -13,9 +13,9 @@ import jinja2, markdown, yaml
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 # Fields used by the website only; they are left out of the BibTeX shown to visitors.
-SITE_FIELDS = {"arxiv", "code", "slides", "video", "website", "award"}
+SITE_FIELDS = {"arxiv", "code", "slides", "video", "website", "award", "data", "featured"}
 VENUE_FIELDS = ("journal", "booktitle", "howpublished", "school", "publisher")
-LINK_FIELDS = {"code": "Code", "slides": "Slides", "video": "Video", "website": "Website"}
+LINK_FIELDS = {"code": "Code", "data": "Data", "slides": "Slides", "video": "Video", "website": "Website"}
 ACCENTS = {"'": "\u0301", "`": "\u0300", '"': "\u0308", "^": "\u0302", "~": "\u0303",
            "=": "\u0304", ".": "\u0307", "c": "\u0327", "v": "\u030c", "u": "\u0306", "H": "\u030b", "k": "\u0328"}
 
@@ -142,7 +142,8 @@ def view(e, me):
         links.insert(0, ("arXiv", "https://arxiv.org/abs/" + f["arxiv"]))
     words = " ".join([title, venue, f["year"], *(n["name"] for n in names)])
     return {"key": e["key"], "title": title, "url": url, "authors": names, "venue": venue, "year": int(f["year"]),
-            "award": plain(f.get("award", "")), "note": plain(f.get("note", "")), "bibtex": to_bibtex(e),
+            "award": plain(f.get("award", "")), "short": (re.search(r"\(([^()]+)\)", venue) or [0, venue])[1] + " " + f["year"], "note": plain(f.get("note", "")),
+            "featured": plain(f.get("featured", "")), "tags": " ".join(k for k in ("award", "code", "data") if f.get(k)), "bibtex": to_bibtex(e),
             "links": links, "search": words.lower(),
             "preprint": e["type"] in ("misc", "unpublished") or "arxiv" in venue.lower()}
 
@@ -159,6 +160,7 @@ def build():
     for p in sorted(pubs, key=lambda p: (-p["year"], p["preprint"])):
         years.setdefault(p["year"], []).append(p)
     sections = list(years.items())
+    featured = [p for _, papers in sections for p in papers if p["featured"]]
 
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "static", OUT / "static")
@@ -169,7 +171,7 @@ def build():
         body = body.replace("](/", "](" + root).replace('src="/', f'src="{root}')
         ctx = dict(site=site, page=page, slug="" if home else src.stem, root=root,
                    content=markdown.markdown(body, extensions=["extra", "sane_lists"]),
-                   sections=sections)
+                   sections=sections, featured=featured)
         dest = OUT / ("index.html" if home else f"{src.stem}/index.html")
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(env.get_template(page.get("template", "page") + ".html").render(ctx), "utf-8")

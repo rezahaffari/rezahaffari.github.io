@@ -31,7 +31,9 @@ One paper, one entry.
 
 When asked to "check for new papers", compare DBLP (https://dblp.org/pid/57/5129.html) and arXiv with the file, including whether any listed preprint has now been published. Show the list first.
 
-Site-only fields, not shown in the BibTeX popup: `arxiv`, `code`, `slides`, `video`, `website`, `award`.
+Site-only fields, not shown in the BibTeX popup: `arxiv`, `code`, `data`, `slides`, `video`, `website`, `award`, `featured`.
+
+`featured = {One sentence.}` puts a paper under "Highlights" at the top of the publications page. Keep it to about six.
 
 ## Privacy
 
